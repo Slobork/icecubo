@@ -726,7 +726,7 @@ if (! function_exists('icecubo_register_abilities') ) {
             ],
         ) );
 
-        // If Pro version is active
+        // Register abilities only when IceCubo Pro is licensed.
         if (icecubo_check_license() != false) {
         
             // Register the ability to read and update design-template availability.
@@ -863,7 +863,109 @@ if (! function_exists('icecubo_register_abilities') ) {
                 ),
             ) );
 
-        }
+            wp_register_ability( 'icecubo/navigation-global-style', array(
+                'label' => __( 'IceCubo - Navigation Global Style', 'icecubo' ),
+                'description' => __( 'Lists navigation global style options that can be added as additional classes to navigation block. You can also update these as global classes to all navigation blocks or reset them.', 'icecubo' ),
+                'category' => 'icecubo-ai-tools',
+                'execute_callback' => 'icecubo_ability_callback_navigation_global_style',
+                'permission_callback' => function( $input = array() ) {
+                    if (
+                        is_array( $input )
+                        && isset( $input['prompt'] )
+                        && in_array( $input['prompt'], array( 'global', 'reset' ), true )
+                    ) {
+                        return current_user_can( 'manage_options' );
+                    }
+
+                    return current_user_can( 'edit_posts' );
+                },
+                'meta' => array(
+                    'public'       => true,
+                    'show_in_rest' => true,
+                    'mcp'          => array( 'public' => true ),
+                    'annotations'  => array(
+                        'readonly'    => false,
+                        'destructive' => false,
+                        'idempotent'  => true,
+                    ),
+                ),
+                'input_schema' => array(
+                    'type'       => 'object',
+                    'properties' => array(
+                        'prompt' => array(
+                            'type'        => 'string',
+                            'enum'        => array( 'list', 'global', 'reset' ),
+                            'default'     => 'list',
+                            'description' => __( 'Use list to read current state of global classes and available choices, global to update classes applied site-wide, or reset to clear the global classes.', 'icecubo' ),
+                        ),
+                        'overlay_button' => array(
+                            'type'        => 'string',
+                            'enum'        => array( '', 'ice-modal-button-round', 'ice-modal-button-square' ),
+                            'default'     => '',
+                            'description' => __( 'Overlay button style. Empty leaves this class group unchanged.', 'icecubo' ),
+                        ),
+                        'hover_effect' => array(
+                            'type'        => 'string',
+                            'enum'        => array( '', 'ice-hover-transit-from-left', 'ice-hover-transit-from-right', 'ice-hover-transit-from-center', 'ice-hover-transit-pulse' ),
+                            'default'     => '',
+                            'description' => __( 'Hover effect. Empty leaves this class group unchanged.', 'icecubo' ),
+                        ),
+                        'hover_effect_size' => array(
+                            'type'        => 'string',
+                            'enum'        => array( '', 'ice-hov-huge' ),
+                            'default'     => '',
+                            'description' => __( 'Hover effect size. Empty leaves this class group unchanged.', 'icecubo' ),
+                        ),
+                        'hover_effect_speed' => array(
+                            'type'        => 'string',
+                            'enum'        => array( '', 'ice-hov-slow' ),
+                            'default'     => '',
+                            'description' => __( 'Hover effect speed. Empty leaves this class group unchanged.', 'icecubo' ),
+                        ),
+                        'submenu_style' => array(
+                            'type'        => 'string',
+                            'enum'        => array( '', 'ice-submenu-shade-natural', 'ice-submenu-shade-deep', 'ice-submenu-shade-sharp', 'ice-submenu-shade-outlined', 'ice-submenu-shade-crisp', 'ice-submenu-shade-mild', 'ice-submenu-shade-tiny', 'ice-submenu-shade-large' ),
+                            'default'     => '',
+                            'description' => __( 'Submenu style. Empty leaves this class group unchanged.', 'icecubo' ),
+                        ),
+                        'submenu_animation' => array(
+                            'type'        => 'string',
+                            'enum'        => array( '', 'ice-submenu-anim-pushUp', 'ice-submenu-anim-pushLeft', 'ice-submenu-anim-pushRight', 'ice-submenu-anim-pushDown' ),
+                            'default'     => '',
+                            'description' => __( 'Submenu animation. Empty leaves this class group unchanged.', 'icecubo' ),
+                        ),
+                    ),
+                    'additionalProperties' => false,
+                    'description' => __( 'Omit prompt or use list to read settings. For global, set one or more class groups. Use reset to clear the global value.', 'icecubo' ),
+                ),
+                'output_schema' => array(
+                    'type'       => 'object',
+                    'properties' => array(
+                        'result' => array(
+                            'type'       => 'object',
+                            'properties' => array(
+                                'prompt' => array( 'type' => 'string' ),
+                                'global_classes' => array( 'type' => 'string' ),
+                                'available_classes' => array(
+                                    'type' => 'object',
+                                    'properties' => array(
+                                        'overlay_button' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                        'hover_effect' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                        'hover_effect_size' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                        'hover_effect_speed' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                        'submenu_style' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                        'submenu_animation' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                    ),
+                                ),
+                            ),
+                            'required' => array( 'prompt', 'global_classes', 'available_classes' ),
+                        ),
+                    ),
+                    'required' => array( 'result' ),
+                ),
+            ) );
+
+        } // end the Pro version check
 
     } // function icecubo_register_abilities end
 } // function_exists check end
@@ -1591,5 +1693,112 @@ if (icecubo_check_license() != false) {
             return array( 'result' => $result );
         }
     }
-    
-}
+
+    // The callback that runs when the navigation-global-style ability is executed.
+    if ( ! function_exists( 'icecubo_ability_callback_navigation_global_style' ) ) {
+        function icecubo_ability_callback_navigation_global_style( $input = array() ) {
+            if ( ! function_exists( 'icecubo_check_license' ) || icecubo_check_license() == false ) {
+                return new WP_Error(
+                    'icecubo_navigation_style_license_required',
+                    __( 'An active IceCubo Pro license is required to manage navigation global styles.', 'icecubo' )
+                );
+            }
+
+            $input = is_array( $input ) ? $input : array();
+            $mode  = isset( $input['prompt'] ) ? $input['prompt'] : 'list';
+
+            $available_classes = array(
+                'overlay_button' => array(
+                    'ice-modal-button-round'  => __( 'Round', 'icecubo' ),
+                    'ice-modal-button-square' => __( 'Square', 'icecubo' ),
+                ),
+                'hover_effect' => array(
+                    'ice-hover-transit-from-left'   => __( 'Transit from left', 'icecubo' ),
+                    'ice-hover-transit-from-right'  => __( 'Transit from right', 'icecubo' ),
+                    'ice-hover-transit-from-center' => __( 'Transit from center', 'icecubo' ),
+                    'ice-hover-transit-pulse'       => __( 'Pulse', 'icecubo' ),
+                ),
+                'hover_effect_size' => array(
+                    'ice-hov-huge' => __( 'Huge', 'icecubo' ),
+                ),
+                'hover_effect_speed' => array(
+                    'ice-hov-slow' => __( 'Slow', 'icecubo' ),
+                ),
+                'submenu_style' => array(
+                    'ice-submenu-shade-natural'  => __( 'Shade Natural', 'icecubo' ),
+                    'ice-submenu-shade-deep'     => __( 'Shade Deep', 'icecubo' ),
+                    'ice-submenu-shade-sharp'    => __( 'Shade Sharp', 'icecubo' ),
+                    'ice-submenu-shade-outlined' => __( 'Shade Outlined', 'icecubo' ),
+                    'ice-submenu-shade-crisp'    => __( 'Shade Crisp', 'icecubo' ),
+                    'ice-submenu-shade-mild'     => __( 'Shade Mild', 'icecubo' ),
+                    'ice-submenu-shade-tiny'     => __( 'Shade Tiny', 'icecubo' ),
+                    'ice-submenu-shade-large'    => __( 'Shade Large', 'icecubo' ),
+                ),
+                'submenu_animation' => array(
+                    'ice-submenu-anim-pushUp'    => __( 'Push Up', 'icecubo' ),
+                    'ice-submenu-anim-pushLeft'  => __( 'Push Left', 'icecubo' ),
+                    'ice-submenu-anim-pushRight' => __( 'Push Right', 'icecubo' ),
+                    'ice-submenu-anim-pushDown'  => __( 'Push Down', 'icecubo' ),
+                ),
+            );
+
+            if ( ! in_array( $mode, array( 'list', 'global', 'reset' ), true ) ) {
+                return new WP_Error(
+                    'icecubo_invalid_navigation_prompt',
+                    __( 'prompt must be list, global, or reset.', 'icecubo' )
+                );
+            }
+
+            $global_classes = (string) get_option( 'icecubo_navigation_global_classes', '' );
+
+            if ( 'reset' === $mode ) {
+                update_option( 'icecubo_navigation_global_classes', '' );
+                $global_classes = '';
+            } elseif ( 'global' === $mode ) {
+                $changes = array();
+
+                foreach ( $available_classes as $group => $classes ) {
+                    if ( ! isset( $input[ $group ] ) || '' === $input[ $group ] ) {
+                        continue;
+                    }
+
+                    if ( ! array_key_exists( $input[ $group ], $classes ) ) {
+                        return new WP_Error(
+                            'icecubo_invalid_navigation_class',
+                            sprintf( __( 'The selected value for %s is not available.', 'icecubo' ), $group )
+                        );
+                    }
+
+                    $changes[ $group ] = $input[ $group ];
+                }
+
+                if ( empty( $changes ) ) {
+                    return new WP_Error(
+                        'icecubo_navigation_classes_required',
+                        __( 'Choose at least one class group to update, or use reset to clear the global value.', 'icecubo' )
+                    );
+                }
+
+                $classes = preg_split( '/\s+/', trim( $global_classes ) );
+                $classes = array_values( array_filter( $classes ) );
+
+                foreach ( $changes as $group => $selected_class ) {
+                    $classes = array_diff( $classes, array_keys( $available_classes[ $group ] ) );
+                    $classes[] = $selected_class;
+                }
+
+                $global_classes = implode( ' ', array_unique( $classes ) );
+                update_option( 'icecubo_navigation_global_classes', $global_classes );
+            }
+
+            return array(
+                'result' => array(
+                    'prompt'            => $mode,
+                    'global_classes'    => $global_classes,
+                    'available_classes' => $available_classes,
+                ),
+            );
+        }
+    }
+
+} // end the Pro version check
