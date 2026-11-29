@@ -389,7 +389,7 @@ if (! function_exists('icecubo_register_abilities') ) {
         ) );
 
         // Register the ability to get the individual block styles.
-        wp_register_ability( 'icecubo/get-individual-block-styles', array(
+        wp_register_ability( 'icecubo/individual-block-styles', array(
             'label' => __( 'IceCubo - Get Individual Block Styles', 'icecubo' ),
             'description' => __( 'Gets the styles for a specific block. The request should be a valid block slug i.e. "core/paragraph", "core/heading", "core/query", etc. to get the styles for that specific block. You can utilize the "icecubo/list-blocks" ability to list all available blocks.', 'icecubo' ),
             'category' => 'icecubo-ai-tools',
@@ -451,7 +451,7 @@ if (! function_exists('icecubo_register_abilities') ) {
 /*
         // Register a combined ability for block names and block styles.
 
-        // ****************** I'll decide later for its inclusion ******************
+        // ****************** I'll decide later for its inclusion ****************** 
 
         wp_register_ability( 'icecubo/block-styles', array(
             'label' => __( 'IceCubo - Block Styles', 'icecubo' ),
@@ -535,8 +535,8 @@ if (! function_exists('icecubo_register_abilities') ) {
 */
 
         // Register the ability to get theme's global options.
-        wp_register_ability( 'icecubo/get-global-options', array(
-            'label' => __( 'IceCubo - Get Theme\'s Global Settings', 'icecubo' ),
+        wp_register_ability( 'icecubo/global-options', array(
+            'label' => __( 'IceCubo - Theme\'s Global Settings', 'icecubo' ),
             'description' => __( 'Retrieve IceCubo theme global settings. Use "colors", "gradients", "spacing_theme", "typography", "font_sizes_theme", "font_families_theme", "custom", "shadows" or "all" as the request.', 'icecubo' ),
             'category' => 'icecubo-ai-tools',
             'execute_callback' => 'icecubo_ability_callback_get_theme_global_settings',
@@ -653,8 +653,8 @@ if (! function_exists('icecubo_register_abilities') ) {
         ) );
 
         // Register the ability to list all animations.
-        wp_register_ability( 'icecubo/list-animations', array(
-            'label' => __( 'IceCubo - List Animations And Related Options', 'icecubo' ),
+        wp_register_ability( 'icecubo/animations', array(
+            'label' => __( 'IceCubo - Animations And Related Options', 'icecubo' ),
             'description' => __( 'Lists available IceCubo animations and related options. Administrators can optionally set whether animation styles load globally.', 'icecubo' ),
             'category' => 'icecubo-ai-tools',
             'execute_callback' => 'icecubo_ability_callback_get_all_animations',
@@ -732,7 +732,7 @@ if (! function_exists('icecubo_register_abilities') ) {
             // Register the ability to read and update design-template availability.
             wp_register_ability( 'icecubo/design-templates', array(
                 'label' => __( 'IceCubo - Design Templates', 'icecubo' ),
-                'description' => __( 'Reads the availability of the ten IceCubo design templates. Optionally set individual templates to true or false to enable or disable them. When enabled, full-page patterns and section patterns assosiated with each design template become available through the Site Editor and Post/Page Editor.', 'icecubo' ),
+                'description' => __( 'Reads the availability of the IceCubo design templates. Optionally set individual templates to true or false to enable or disable them. When enabled, full-page patterns and section patterns assosiated with each design template become available through the Site Editor and Post/Page Editor.', 'icecubo' ),
                 'category' => 'icecubo-ai-tools',
                 'execute_callback' => 'icecubo_ability_callback_design_templates',
                 
@@ -871,8 +871,8 @@ if (! function_exists('icecubo_register_abilities') ) {
                 'permission_callback' => function( $input = array() ) {
                     if (
                         is_array( $input )
-                        && isset( $input['prompt'] )
-                        && in_array( $input['prompt'], array( 'global', 'reset' ), true )
+                        && isset( $input['mode'] )
+                        && in_array( $input['mode'], array( 'update', 'reset' ), true )
                     ) {
                         return current_user_can( 'manage_options' );
                     }
@@ -892,11 +892,11 @@ if (! function_exists('icecubo_register_abilities') ) {
                 'input_schema' => array(
                     'type'       => 'object',
                     'properties' => array(
-                        'prompt' => array(
+                        'mode' => array(
                             'type'        => 'string',
-                            'enum'        => array( 'list', 'global', 'reset' ),
+                            'enum'        => array( 'list', 'update', 'reset' ),
                             'default'     => 'list',
-                            'description' => __( 'Use list to read current state of global classes and available choices, global to update classes applied site-wide, or reset to clear the global classes.', 'icecubo' ),
+                            'description' => __( 'Use list to read current state of global classes and available choices, update to update classes applied site-wide, or reset to clear the global classes.', 'icecubo' ),
                         ),
                         'overlay_button' => array(
                             'type'        => 'string',
@@ -936,7 +936,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                         ),
                     ),
                     'additionalProperties' => false,
-                    'description' => __( 'Omit prompt or use list to read settings. For global, set one or more class groups. Use reset to clear the global value.', 'icecubo' ),
+                    'description' => __( 'Omit mode or use list to read settings. For update, set one or more class groups. Use reset to clear the global value.', 'icecubo' ),
                 ),
                 'output_schema' => array(
                     'type'       => 'object',
@@ -944,7 +944,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                         'result' => array(
                             'type'       => 'object',
                             'properties' => array(
-                                'prompt' => array( 'type' => 'string' ),
+                                'mode' => array( 'type' => 'string' ),
                                 'global_classes' => array( 'type' => 'string' ),
                                 'available_classes' => array(
                                     'type' => 'object',
@@ -958,7 +958,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                                     ),
                                 ),
                             ),
-                            'required' => array( 'prompt', 'global_classes', 'available_classes' ),
+                            'required' => array( 'mode', 'global_classes', 'available_classes' ),
                         ),
                     ),
                     'required' => array( 'result' ),
@@ -1705,7 +1705,7 @@ if (icecubo_check_license() != false) {
             }
 
             $input = is_array( $input ) ? $input : array();
-            $mode  = isset( $input['prompt'] ) ? $input['prompt'] : 'list';
+            $mode  = isset( $input['mode'] ) ? $input['mode'] : 'list';
 
             $available_classes = array(
                 'overlay_button' => array(
@@ -1742,10 +1742,10 @@ if (icecubo_check_license() != false) {
                 ),
             );
 
-            if ( ! in_array( $mode, array( 'list', 'global', 'reset' ), true ) ) {
+            if ( ! in_array( $mode, array( 'list', 'update', 'reset' ), true ) ) {
                 return new WP_Error(
-                    'icecubo_invalid_navigation_prompt',
-                    __( 'prompt must be list, global, or reset.', 'icecubo' )
+                    'icecubo_invalid_navigation_mode',
+                    __( 'mode must be list, update, or reset.', 'icecubo' )
                 );
             }
 
@@ -1754,7 +1754,7 @@ if (icecubo_check_license() != false) {
             if ( 'reset' === $mode ) {
                 update_option( 'icecubo_navigation_global_classes', '' );
                 $global_classes = '';
-            } elseif ( 'global' === $mode ) {
+            } elseif ( 'update' === $mode ) {
                 $changes = array();
 
                 foreach ( $available_classes as $group => $classes ) {
@@ -1793,7 +1793,7 @@ if (icecubo_check_license() != false) {
 
             return array(
                 'result' => array(
-                    'prompt'            => $mode,
+                    'mode'              => $mode,
                     'global_classes'    => $global_classes,
                     'available_classes' => $available_classes,
                 ),
