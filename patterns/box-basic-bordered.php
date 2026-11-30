@@ -6,6 +6,7 @@ if (! defined('ABSPATH') ) {
 /**
  * Title: Basic group box with border minimal
  * Slug: icecubo/box-in-group-bordered
+ * Description: A basic group box - minimal styling with border and padding, suitable for highlighting content.
  * Categories: icecubo-box
  */
 ?>

@@ -6,16 +6,18 @@ if (! defined('ABSPATH') ) {
 /**
  * Title: 404 error content (2 columns).
  * Slug: icecubo/404-2columns
+ * Description: A 404 error page with two columns, one for the error message and one for a search form.
  * Categories: icecubo-404
  */
 ?>
 <!-- wp:group {"layout":{"type":"constrained"}} -->
 <div class="wp-block-group">
+<!-- wp:paragraph {"className":"is-style-icecubo-text-subtitle","style":{"elements":{"link":{"color":{"text":"var:preset|color|handle-contrast-6"}}}},"textColor":"handle-contrast-6","fontSize":"large"} -->
+<p class="is-style-icecubo-text-subtitle has-handle-contrast-6-color has-text-color has-link-color has-large-font-size">SORRY, YOU'VE HIT AN ERROR</p>
+<!-- /wp:paragraph -->
 <!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|xxx-small"}}} -->
-<div class="wp-block-column"><!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size">ERROR</p>
-<!-- /wp:paragraph -->
+<div class="wp-block-column">
 
 <!-- wp:heading {"level":1,"fontSize":"xl"} -->
 <h1 class="wp-block-heading has-xl-font-size">PAGE NOT FOUND</h1>
