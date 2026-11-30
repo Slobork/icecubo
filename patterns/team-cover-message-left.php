@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Team with a cover message on left.
+ * Description: A team section arranged in columns, with member portraits, names, roles, and social links.
  * Slug: icecubo/team-cover-message-left
  * Categories: icecubo-team
  */

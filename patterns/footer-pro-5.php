@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Cover in 4:3 format with a background image symbolizing Growing With Arrow Up (Premium).
+ * Description: A footer arranged in the number of sections described in the title, with grouped footer content and its stated background or divider treatment.
  * Slug: icecubo/footer-pro-5
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

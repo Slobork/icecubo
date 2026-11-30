@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features in columns with heading and image aside (Minimal bordered).
+ * Description: A feature section using columns, image or media blocks.
  * Slug: icecubo/features-basic-heading-img-aside-bordered
  * Categories: icecubo-features
  */

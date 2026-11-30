@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Background Image, Left Aligned Call To Action Encompassed in a Transparent Group.
+ * Description: A hero header built around a full-width background image, with the headline and call to action positioned as indicated by the layout.
  * Slug: icecubo/header-pro-template-2-2
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

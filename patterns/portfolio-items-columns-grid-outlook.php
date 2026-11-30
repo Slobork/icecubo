@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Portfolio items in columns composing a grid outlook.
+ * Description: A portfolio layout featuring project imagery and a grid or gallery arrangement.
  * Slug: icecubo/portfolio-items-columns-grid-outlook
  * Categories: icecubo-portfolio
  */

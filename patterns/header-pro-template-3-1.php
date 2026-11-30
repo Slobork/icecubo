@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Square Image and a List of Features Aside with a Call To Action. Curvy Ending Background.
+ * Description: A hero header combining a prominent headline and call to action with the image and decorative background treatment described in the layout.
  * Slug: icecubo/header-pro-template-3-1
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

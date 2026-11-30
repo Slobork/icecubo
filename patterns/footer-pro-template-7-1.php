@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - generic background color, double separator line at the top.
+ * Description: A two-section footer with a configurable background color, a decorative top divider.
  * Slug: icecubo/footer-pro-template-7-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

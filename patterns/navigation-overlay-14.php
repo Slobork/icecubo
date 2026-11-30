@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Gradient Background with Scaling Animation from the Top. Aligned center.
+ * Description: A centered vertical navigation overlay that scales in from the top over a radial gradient, with a rounded lower edge and outlined sides.
  * Slug: icecubo/navigation-overlay-14
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

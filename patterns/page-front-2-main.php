@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Basic Layout used on the front page (2). Features and testimonials sections.
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-front-2-main
  * Categories: icecubo-section
  */

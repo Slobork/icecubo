@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Single portfolio item and a gallery placeholder aside.
+ * Description: A portfolio layout featuring project imagery and a grid or gallery arrangement.
  * Slug: icecubo/portfolio-single-item-gallery-aside
  * Categories: icecubo-portfolio
  */

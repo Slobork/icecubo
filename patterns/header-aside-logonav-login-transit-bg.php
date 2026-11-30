@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: One side Logo/nav, Other side Login link. Transit background.
+ * Description: A site header centered on the logo and navigation, with the menu alignment and visual treatment described in the title.
  * Slug: icecubo/header-aside-logonav-login-transit-bg
  * Categories: icecubo-header
  * Block Types: core/template-part/header

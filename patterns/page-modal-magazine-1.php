@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Magazine Style 1.
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-modal-magazine-1
  * Categories: hidden
  * Inserter: false

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Portfolio in columns.
+ * Description: A portfolio layout featuring project imagery and a grid or gallery arrangement.
  * Slug: icecubo/portfolio-basic
  * Categories: icecubo-portfolio
  */

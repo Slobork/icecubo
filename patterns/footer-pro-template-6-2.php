@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors - matching background color, square background box at the right.
+ * Description: A three-section footer with matching background colors.
  * Slug: icecubo/footer-pro-template-6-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

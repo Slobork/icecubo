@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Present a features in group. Columns with large image aside. CTA on the top and descriptions with star.
+ * Description: A feature section with a large image, an action button, a two-column layout; supporting details follow the arrangement described in the title.
  * Slug: icecubo/section-group-columns-large-img-aside-top-cta-feature-stars
  * Categories: icecubo-section
  */

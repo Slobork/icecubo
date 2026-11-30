@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header inner: Spread elements: Logo - nav (Classy menu color).
+ * Description: A site header centered on the logo and navigation, with the menu alignment and visual treatment described in the title.
  * Slug: icecubo/header-basic-wide-construct-menu-classy
  * Categories: hidden
  */

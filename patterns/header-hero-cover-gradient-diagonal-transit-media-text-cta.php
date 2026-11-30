@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With a Hero Section. Call to action after the list items. Cover with diagonal transit background.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons, a feature list.
  * Slug: icecubo/header-hero-cover-gradient-diagonal-transit-media-text-cta
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

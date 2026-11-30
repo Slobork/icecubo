@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Boxes with minimal border and arrow link. Set as columns with cover, optionally add a cover image.
+ * Description: Cover-backed columns with image blocks, arrow-style links, with spacing, borders, and background styling.
  * Slug: icecubo/boxes-with-arrow-link-bordered
  * Categories: icecubo-box
  */

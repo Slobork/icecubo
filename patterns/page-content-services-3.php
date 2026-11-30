@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Services page (3).
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-services-3
  * Categories: icecubo-page-services
  */

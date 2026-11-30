@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Logo - navigation - social icons.
+ * Description: A footer arranged in the number of sections described in the title, with a site logo or title, navigation links, social links and its stated background or divider treatment.
  * Slug: icecubo/footer-logo-nav-soc
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

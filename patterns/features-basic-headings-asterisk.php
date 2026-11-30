@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Wide align columns block for features with headings and asterisk.
+ * Description: A feature section using columns.
  * Slug: icecubo/features-basic-headings-asterisk
  * Categories: icecubo-features
  */

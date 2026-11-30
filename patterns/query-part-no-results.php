@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: No results on a query.
+ * Description: A post-query layout showing post listings in the arrangement described by the title.
  * Slug: icecubo/query-part-no-results
  * Categories: hidden
  * Inserter: false

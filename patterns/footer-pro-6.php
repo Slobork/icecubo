@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors with a pink stained background image (Premium).
+ * Description: A footer arranged in the number of sections described in the title, with grouped footer content and its stated background or divider treatment.
  * Slug: icecubo/footer-pro-6
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

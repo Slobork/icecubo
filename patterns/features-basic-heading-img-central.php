@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features in columns with heading and image centrally aligned.
+ * Description: A feature section using columns, image or media blocks.
  * Slug: icecubo/features-basic-heading-img-central
  * Categories: icecubo-features
  */

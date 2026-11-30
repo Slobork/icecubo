@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer basic.
+ * Description: A post metadata or footer element arranged with the alignment and styling described in the title.
  * Slug: icecubo/post-footer-oval
  * Categories: hidden
  * Inserter: false

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Posts splitted in 2 columns, wrapped in a group. Featured image as a cover.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-division-one-cover-img
  * Categories: icecubo-query-division-one
  */

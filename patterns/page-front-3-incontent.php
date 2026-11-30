@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Basic layout front page (3). Header-Hero plus achievement in numbers, features partners logo, pricing, and testimonials sections.
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-front-3-incontent
  * Categories: icecubo-page-front
  */

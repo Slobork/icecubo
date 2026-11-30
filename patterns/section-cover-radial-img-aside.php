@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover - radial background, text and image aside in two columns.
+ * Description: A section using image or cover blocks, columns, with overlap, alignment, and background styling.
  * Slug: icecubo/section-cover-radial-img-aside
  * Categories: icecubo-section
  */

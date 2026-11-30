@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With a Hero Section. Call to action with large image. Overlapping cover background.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
  * Slug: icecubo/header-hero-cover-overlap-cta-large-image
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

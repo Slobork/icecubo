@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Group boxes in columns 3.
+ * Description: Cover-backed columns with headings and supporting copy, action buttons, with spacing, borders, and background styling.
  * Slug: icecubo/boxes-with-cover-bg-colorized-3
  * Categories: icecubo-box
  */

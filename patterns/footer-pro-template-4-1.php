@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - highlight background color, double dotted separator at the top.
+ * Description: A two-section footer with dotted top divider.
  * Slug: icecubo/footer-pro-template-4-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

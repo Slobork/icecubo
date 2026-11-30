@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: Spread elements: Logo - nav. Transit background from dark to primary color.
+ * Description: An overlay menu layout with the alignment, color treatment, and opening effect described in the title.
  * Slug: icecubo/header-basic-wide-cover-gradient
  * Categories: icecubo-header
  * Block Types: core/template-part/header

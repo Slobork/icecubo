@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: One side Logo/nav, Other side Social icons.
+ * Description: A site header pairing navigation with social links and the alignment and color treatment described in the title.
  * Slug: icecubo/header-aside-logonav-social
  * Categories: icecubo-header
  * Block Types: core/template-part/header

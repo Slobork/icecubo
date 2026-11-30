@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Features with a cover message on the left.
+ * Description: A feature section using columns, image or media blocks.
  * Slug: icecubo/features-columns-message-left
  * Categories: icecubo-features
  */

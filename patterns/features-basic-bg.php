@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features in columns with background.
+ * Description: A feature section using columns.
  * Slug: icecubo/features-basic-bg
  * Categories: icecubo-features
  */

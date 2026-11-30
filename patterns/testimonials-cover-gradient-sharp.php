@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials with a sharp splitted background cover.
+ * Description: A testimonial layout with grouped testimonial content.
  * Slug: icecubo/testimonials-cover-gradient-sharp
  * Categories: icecubo-testimonials
  */

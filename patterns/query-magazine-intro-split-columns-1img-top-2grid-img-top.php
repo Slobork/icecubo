@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Offset split posts: 1st prominent column with image at the top. 2nd grid of posts with image at the top.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-magazine-intro-split-columns-1img-top-2grid-img-top
  * Categories: icecubo-query-magazine-intro
  */

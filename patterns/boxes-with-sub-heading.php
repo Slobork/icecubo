@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Basic group boxes as columns.
+ * Description: A multi-column layout with headings and supporting copy, action buttons, with spacing, borders, and background styling.
  * Slug: icecubo/boxes-with-sub-heading
  * Categories: icecubo-box
  */

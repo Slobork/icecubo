@@ -4,7 +4,8 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: "Generic Background Color with Sub-menus Hidden. Curved at the Bottom Left. Aligned Right."
+ * Title: Generic Background Color with Sub-menus Hidden. Curved at the Bottom Left. Aligned Right.
+ * Description: A right-aligned vertical navigation overlay with hidden submenus and a fade-in entrance. Its generic-color background has a curved lower-left edge and contrasting borders.
  * Slug: icecubo/navigation-overlay-15
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

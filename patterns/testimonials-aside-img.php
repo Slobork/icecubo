@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials in columns with image aside.
+ * Description: A testimonial layout with an image and a multi-column arrangement.
  * Slug: icecubo/testimonials-aside-image
  * Categories: icecubo-testimonials
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors with a curvy border at the top.
+ * Description: A footer arranged in the number of sections described in the title, with a site logo or title and its stated background or divider treatment.
  * Slug: icecubo/footer-two-floors-curvy-top-border
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

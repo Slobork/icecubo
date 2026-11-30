@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials with a cover message aside, sharp splitted background.
+ * Description: A testimonial layout with a multi-column arrangement.
  * Slug: icecubo/testimonials-cover-message-aside-sharp-bg
  * Categories: icecubo-testimonials
  */

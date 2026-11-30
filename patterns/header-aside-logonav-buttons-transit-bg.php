@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: One side Logo/nav, Other side Buttons (Transit background).
+ * Description: A site header combining the logo and navigation with action buttons, using the placement and background treatment described in the title.
  * Slug: icecubo/header-aside-logonav-buttons-transit-bg
  * Categories: icecubo-header
  * Block Types: core/template-part/header

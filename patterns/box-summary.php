@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Summary box
+ * Description: A grouped content area with headings and supporting copy, with spacing, borders, and background styling.
  * Slug: icecubo/box-summary
  * Categories: icecubo-box
  */

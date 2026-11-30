@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Mix Matching and Primary Colors with Horizontal Scaling Animation. Large Curved Left Edge. Aligned left.
+ * Description: A left-aligned vertical navigation overlay that scales in horizontally, with a large curved lower edge and a radial gradient cover.
  * Slug: icecubo/navigation-overlay-12
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

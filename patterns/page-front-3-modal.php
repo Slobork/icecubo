@@ -4,7 +4,8 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Basic layout front page (3). Header-Hero plus achievement in numbers, features partners logo, pricing, and testimonials sections.
+ * Title: Basic layout front page (3). Header-Hero plus achievement in numbers, featured partners' logo, pricing, and testimonials sections.
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-front-3-modal
  * Categories: hidden
  * Inserter: false

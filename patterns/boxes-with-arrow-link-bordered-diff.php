@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Boxes with minimal border and different arrow link. Duplicate the column you wish to use and delete the others.
+ * Description: Cover-backed columns with image blocks, action buttons, arrow-style links, with spacing, borders, and background styling.
  * Slug: icecubo/boxes-with-arrow-link-bordered-diff
  * Categories: icecubo-box
  */

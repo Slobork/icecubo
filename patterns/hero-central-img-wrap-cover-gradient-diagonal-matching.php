@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Placeholder with image placed centrally. Diagonal matching transit cover background.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
  * Slug: icecubo/hero-central-img-wrap-cover-gradient-diagonal-matching
  * Categories: icecubo-hero
  */

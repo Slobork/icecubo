@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials basic outline in columns.
+ * Description: A testimonial layout with a multi-column arrangement.
  * Slug: icecubo/testimonials-1st
  * Categories: icecubo-testimonials
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors - transparent dark background color with a floating stain. About us balloon on the left side.
+ * Description: A three-section footer with dark background, balloon decoration.
  * Slug: icecubo/footer-pro-template-8-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

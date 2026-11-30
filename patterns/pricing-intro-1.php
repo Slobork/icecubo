@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Pricing boxes with intro text in its separate column.
+ * Description: A pricing section with plan columns and the intro or color treatment described in the title.
  * Slug: icecubo/pricing-intro-1
  * Categories: icecubo-pricing
  */

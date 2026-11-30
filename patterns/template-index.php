@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Classic Blog - post's title first.
+ * Description: A post-query layout showing post titles in the arrangement described by the title.
  * Slug: icecubo/template-index
  * Categories: hidden
  * Inserter: false

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonial in the box (with image).
+ * Description: A testimonial layout with an image and a quote block, arranged with the image and quote placement described in the title.
  * Slug: icecubo/testimonials-box-with-image
  * Categories: icecubo-testimonials
  */

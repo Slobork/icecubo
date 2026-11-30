@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Sticky Header. One side Logo/nav, Other side Buttons.
+ * Description: A site header combining the logo and navigation with action buttons, using the placement and background treatment described in the title.
  * Slug: icecubo/header-aside-sticky-logonav-buttons
  * Categories: icecubo-header
  */

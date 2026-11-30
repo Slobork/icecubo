@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With a Hero Section. Two columns CTA above wide image as placeholder.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
  * Slug: icecubo/header-hero-cover-cta-above-wide-img
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

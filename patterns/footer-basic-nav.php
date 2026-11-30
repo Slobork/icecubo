@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Basic with nav menu.
+ * Description: A footer arranged in the number of sections described in the title, with navigation links and its stated background or divider treatment.
  * Slug: icecubo/footer-basic-nav
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

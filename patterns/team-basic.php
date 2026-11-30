@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Team members in columns.
+ * Description: A team section arranged in columns, with member portraits, names, roles, and social links.
  * Slug: icecubo/team-basic
  * Categories: icecubo-team
  */

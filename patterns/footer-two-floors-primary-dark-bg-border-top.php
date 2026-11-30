@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - Dark primary background with a border at the top.
+ * Description: A footer arranged in the number of sections described in the title, with grouped footer content and its stated background or divider treatment.
  * Slug: icecubo/footer-2floors-primary-dark-bg-border-top
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

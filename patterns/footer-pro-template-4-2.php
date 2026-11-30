@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors - highlight background color, dotted separator at the top.
+ * Description: A three-section footer with dotted top divider.
  * Slug: icecubo/footer-pro-template-4-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

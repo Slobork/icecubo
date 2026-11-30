@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover - with a narrowed background (collection as placeholders).
+ * Description: A section using image or cover blocks, columns, action buttons, with overlap, alignment, and background styling.
  * Slug: icecubo/section-cover-radial-gradient-center
  * Categories: icecubo-section
  */

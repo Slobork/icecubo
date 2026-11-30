@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Two Floors - Dark Shading Background, with an about us badge on the left side.
+ * Description: A two-section footer with dark background, an about-us badge.
  * Slug: icecubo/footer-pro-template-2-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

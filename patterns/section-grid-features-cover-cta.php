@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Grid - Cover image on one side, call to action on the other side.
+ * Description: A section using image or cover blocks, action buttons, with overlap, alignment, and background styling.
  * Slug: icecubo/section-grid-features-cover-cta
  * Categories: icecubo-section
  */

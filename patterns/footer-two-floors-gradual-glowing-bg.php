@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - Gradual glowing background and horizontal lines at the top.
+ * Description: A footer arranged in the number of sections described in the title, with grouped footer content and its stated background or divider treatment.
  * Slug: icecubo/footer-2floors-gradual-glowing-bg
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Present a features in group. Columns with large image aside. Descriptions with star above.
+ * Description: A feature section with a large image, a two-column layout; supporting details follow the arrangement described in the title.
  * Slug: icecubo/section-group-columns-large-img-aside-feature-stars-above
  * Categories: icecubo-section
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Query of posts (List).
+ * Description: A post-query layout showing post titles, pagination in the arrangement described by the title.
  * Slug: icecubo/query-basic-list
  * Categories: hidden
  * Inserter: false

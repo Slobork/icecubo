@@ -4,7 +4,8 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: "Light with Sub-menus Hidden. Aligned Left.
+ * Title: Light with Sub-menus Hidden. Aligned Left.
+ * Description: A light navigation overlay with a vertically stacked, left-aligned menu, hidden submenus, and a fade-in entrance. It includes a close control and subtle curved edge.
  * Slug: icecubo/navigation-overlay-1
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

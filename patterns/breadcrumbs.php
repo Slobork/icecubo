@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Breadcrumbs conditional pattern.
+ * Description: A conditional breadcrumb navigation element.
  * Slug: icecubo/breadcrumbs
  * Categories: hidden
  */

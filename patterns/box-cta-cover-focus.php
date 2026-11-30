@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call to action box - In a focused cover
+ * Description: Cover-backed columns with headings and supporting copy, action buttons, with spacing, borders, and background styling.
  * Slug: icecubo/box-cta-cover-focus
  * Categories: icecubo-box
  */

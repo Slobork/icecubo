@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: No offset, two columns: 1st with image at the top, 2nd image aside (Expand).
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-magazine-intro-noofsset-1img-top-2img-aside-exp
  * Categories: icecubo-query-magazine-intro
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Blog page with sidebar.
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-modal-blog-with-sidebar
  * Categories: hidden
  * Inserter: false

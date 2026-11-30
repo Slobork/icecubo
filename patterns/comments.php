@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Comments.
+ * Description: A comments area with a comments heading, comment entries, author details, and pagination.
  * Slug: icecubo/comments
  * Categories: hidden
  * Inserter: false

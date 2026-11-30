@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Placeholder with image placed centrally. Sharp overlap cover background.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
  * Slug: icecubo/hero-cover-overlap-cta-large-image
  * Categories: icecubo-hero
  */

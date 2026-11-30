@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Posts wrapped in a group. Accent byline and terms.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-division-one-accent-byline-terms
  * Categories: icecubo-query-division-one
  */

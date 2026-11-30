@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Two columns CTA above wide image as placeholder.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
  * Slug: icecubo/hero-two-columns-cta-above-wide-img
  * Categories: icecubo-hero
  */

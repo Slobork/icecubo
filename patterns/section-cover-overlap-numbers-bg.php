@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover - Overlapping section, accent numbers.
+ * Description: A section using image or cover blocks, with overlap, alignment, and background styling.
  * Slug: icecubo/section-cover-overlap-numbers-bg
  * Categories: icecubo-section
  */

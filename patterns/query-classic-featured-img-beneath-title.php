@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Query of posts (Title first).
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-classic-featured-img-beneath-title
  * Categories: icecubo-query
  * Block Types: core/query

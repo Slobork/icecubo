@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials in columns with image at bottom and quote top large (Minimal bordered).
+ * Description: A testimonial layout with an image and a multi-column arrangement.
  * Slug: icecubo/testimonials-bottom-image-bordered-quote-top-large
  * Categories: icecubo-testimonials
  */

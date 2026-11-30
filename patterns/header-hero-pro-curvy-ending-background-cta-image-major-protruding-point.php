@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With A Hero Section - Curvy Ending Background. Title, Call To Action, Image And Major Protruding Point. (Premium).
+ * Description: An image-led header layout with a prominent headline and supporting content.
  * Slug: icecubo/header-hero-pro-curvy-ending-background-cta-image-major-protruding-point
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

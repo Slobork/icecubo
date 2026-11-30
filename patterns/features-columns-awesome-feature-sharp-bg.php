@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Awesome feature cover message with sharp splitted background.
+ * Description: A feature section using columns, image or media blocks.
  * Slug: icecubo/features-columns-awesome-feature-sharp-bg
  * Categories: icecubo-features
  */

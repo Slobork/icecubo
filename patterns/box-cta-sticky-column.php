@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Sticky column - with a call to action
+ * Description: A multi-column layout with headings and supporting copy, action buttons, with spacing, borders, and background styling.
  * Slug: icecubo/box-cta-sticky-column
  * Categories: icecubo-box
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Image on the Right along the Call To Action. Decorative Background Square Shapes.
+ * Description: A hero header pairing a large image with a prominent headline and call to action in an asymmetrical layout.
  * Slug: icecubo/header-pro-template-6-1
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

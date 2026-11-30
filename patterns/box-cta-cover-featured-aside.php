@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call to action box - Featured aside, in a gradient cover
+ * Description: Cover-backed columns with headings and supporting copy, action buttons, with spacing, borders, and background styling.
  * Slug: icecubo/box-cta-cover-featured-aside
  * Categories: icecubo-box
  */

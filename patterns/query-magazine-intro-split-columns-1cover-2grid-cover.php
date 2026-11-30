@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Offset split posts: 1st cover posts in the prominent column. 2nd grid as cover posts.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-magazine-intro-split-columns-1cover-2grid-cover
  * Categories: icecubo-query-magazine-intro
  */

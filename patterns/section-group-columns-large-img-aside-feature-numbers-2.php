@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Present a feature. Columns wrapped with a group element. Large sink styled image aside, numbers on the other side.
+ * Description: A feature section with a large image, a two-column layout; supporting details follow the arrangement described in the title.
  * Slug: icecubo/section-group-columns-large-img-aside-feature-numbers-2
  * Categories: icecubo-section
  */

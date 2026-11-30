@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover - Tall Image On One Side, Call To Action On the Other.
+ * Description: A section using image or cover blocks, columns, with overlap, alignment, and background styling.
  * Slug: icecubo/section-cover-tall-img-cta-inside
  * Categories: icecubo-section
  */

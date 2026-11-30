@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Basic Layout front page (1). Header-Hero plus project sections with a call to action at the end.
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-front-1-incontent
  * Categories: icecubo-page-front
  */

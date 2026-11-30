@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Numbers in columns (with background applied).
+ * Description: A statistics section presenting figures in the column or cover layout described in the title.
  * Slug: icecubo/numbers-basic-bg
  * Categories: icecubo-numbers
  */

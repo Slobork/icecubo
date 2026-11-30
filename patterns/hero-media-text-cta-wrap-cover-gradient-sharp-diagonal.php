@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Media and text as a call to action placeholder. Sharp diagonal cover background.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
  * Slug: icecubo/hero-media-text-cta-wrap-cover-gradient-sharp-diagonal
  * Categories: icecubo-hero
  */

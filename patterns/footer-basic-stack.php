@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Stack: Logo - title - social icons. Large border at the top.
+ * Description: A footer arranged in the number of sections described in the title, with a site logo or title, social links and its stated background or divider treatment.
  * Slug: icecubo/footer-basic-stack
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

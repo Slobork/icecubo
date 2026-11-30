@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors.
+ * Description: A footer arranged in the number of sections described in the title, with a site logo or title, navigation links, social links, a call-to-action button and its stated background or divider treatment.
  * Slug: icecubo/footer-3floors
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

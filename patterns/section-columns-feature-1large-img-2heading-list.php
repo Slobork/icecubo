@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Large image along the heading, paragraph and list items.
+ * Description: A section using image or cover blocks, columns, a list, with overlap, alignment, and background styling.
  * Slug: icecubo/section-columns-feature-1large-img-2heading-list
  * Categories: icecubo-section
  */

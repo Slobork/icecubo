@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Collection with a cover message on the center.
+ * Description: A feature section using columns, image or media blocks, action buttons.
  * Slug: icecubo/features-columns-collection-message-center
  * Categories: icecubo-features
  */

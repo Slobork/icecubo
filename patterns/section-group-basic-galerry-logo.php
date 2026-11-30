@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Stack group with gallery and logo placeholder. Add as many companies as you wish, in a row.
+ * Description: A logo strip built from a gallery, with editable space for a label and company marks.
  * Slug: icecubo/section-group-basic-galerry-logo
  * Categories: icecubo-section
  */

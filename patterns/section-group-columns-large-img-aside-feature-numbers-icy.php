@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Present a features in group. Columns with large image aside, duotone icy styled. Numbers on the other side with different background.
+ * Description: A feature section with a large image, a two-column layout; supporting details follow the arrangement described in the title.
  * Slug: icecubo/section-group-columns-feature-large-img-aside-numbers-icy
  * Categories: icecubo-section
  */

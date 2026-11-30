@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Project info (2).
+ * Description: A section using columns, with overlap, alignment, and background styling.
  * Slug: icecubo/section-columns-project-info-2
  * Categories: icecubo-section
  */

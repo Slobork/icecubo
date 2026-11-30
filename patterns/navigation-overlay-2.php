@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Dark with Sub-menus Hidden. Border on the Left and Bottom. Aligned Right.
+ * Description: A dark navigation overlay with a vertically stacked, right-aligned menu, hidden submenus, and a fade-in entrance. A border accents the left and bottom edges.
  * Slug: icecubo/navigation-overlay-2
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

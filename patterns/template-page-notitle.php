@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Content part for the page template without a title.
+ * Description: A page template content area with the page body and the title or header elements specified in the title.
  * Slug: icecubo/template-page-notitle
  * Categories: hidden
  * Inserter:false

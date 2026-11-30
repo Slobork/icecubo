@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Posts with featured image as a cover.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-classic-featured-img-cover
  * Categories: icecubo-query
  * Block Types: core/query

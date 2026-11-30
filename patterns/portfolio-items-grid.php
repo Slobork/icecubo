@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Portfolio items in a grid.
+ * Description: A portfolio layout featuring project imagery.
  * Slug: icecubo/portfolio-items-grid
  * Categories: icecubo-portfolio
  */

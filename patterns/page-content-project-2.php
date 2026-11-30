@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Project page content (2).
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-content-project-2
  * Categories: icecubo-page-project
  */

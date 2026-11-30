@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors with a decorative shapes on the left (Premium).
+ * Description: A footer arranged in the number of sections described in the title, with grouped footer content and its stated background or divider treatment.
  * Slug: icecubo/footer-pro-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

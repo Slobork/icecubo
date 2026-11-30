@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Posts wrapped in a group - Featured image aside.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-division-one-img-aside
  * Categories: icecubo-query-division-one
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Spread elements: Logo - nav.
+ * Description: An overlay menu layout with the alignment, color treatment, and opening effect described in the title.
  * Slug: icecubo/header-basic
  * Categories: hidden
  * Inserter:false

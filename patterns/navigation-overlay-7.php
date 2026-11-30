@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Light with Scaling Animation from the Top. Aligned center.
+ * Description: A light navigation overlay with a centered vertical menu, a top-down scale-in entrance, and a rounded lower edge.
  * Slug: icecubo/navigation-overlay-7
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

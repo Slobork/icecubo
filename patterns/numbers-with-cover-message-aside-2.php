@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Numbers with a cover message aside
+ * Description: A statistics section presenting figures in the column or cover layout described in the title.
  * Slug: icecubo/numbers-with-cover-message-aside-2
  * Categories: icecubo-numbers
  */

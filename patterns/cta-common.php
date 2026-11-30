@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call to Action - common elements.
+ * Description: A call-to-action content group with a heading, supporting paragraph, and button.
  * Slug: icecubo/cta-common
  * Categories: icecubo-section
  */

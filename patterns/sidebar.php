@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Common sidebar.
+ * Description: A sidebar combining search, recent posts, comments, archives, and social links.
  * Slug: icecubo/sidebar
  * Categories: hidden
  * Inserter: false

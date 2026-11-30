@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call to action box - Stack
+ * Description: A grouped content area with action buttons, with spacing, borders, and background styling.
  * Slug: icecubo/box-cta-stack
  * Categories: icecubo-box
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features at the bottom of the group. Headings with asterisk as placeholder.
+ * Description: A feature section using grouped feature content.
  * Slug: icecubo/section-group-features-headings-asterisk
  * Categories: icecubo-section
  */

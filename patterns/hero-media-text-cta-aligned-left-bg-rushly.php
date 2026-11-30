@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Media and text as a call to action left aligned. Background glowing start with transition to transparent.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
  * Slug: icecubo/hero-media-text-cta-aligned-left-bg-rushly
  * Categories: icecubo-hero
  */

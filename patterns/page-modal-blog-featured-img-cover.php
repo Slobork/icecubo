@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Blog with featured image as a cover of each post.
+ * Description: A page composition combining the sections and layout described in the title.
  * Slug: icecubo/page-modal-blog-featured-img-cover
  * Categories: hidden
  * Inserter: false

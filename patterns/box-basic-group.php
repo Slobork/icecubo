@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Basic group box
+ * Description: A grouped content area with headings and supporting copy, action buttons, with spacing, borders, and background styling.
  * Slug: icecubo/box-in-group
  * Categories: icecubo-box
  */

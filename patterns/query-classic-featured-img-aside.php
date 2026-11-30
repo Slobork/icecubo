@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Featured image aside. Stretch terms to bottom.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
  * Slug: icecubo/query-classic-featured-img-aside
  * Categories: icecubo-query
  * Block Types: core/query

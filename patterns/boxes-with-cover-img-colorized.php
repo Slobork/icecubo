@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Group boxes in columns, with cover - applied background color (Optionally add a cover image).
+ * Description: Cover-backed columns with headings and supporting copy, action buttons, with spacing, borders, and background styling.
  * Slug: icecubo/boxes-with-cover-bg-colorized
  * Categories: icecubo-box
  */
