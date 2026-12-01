@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Three Floors - dark background, zig-zag separator at the top.
- * Description: A three-section footer with dark background, zigzag top divider.
+ * Description: A three-level dark footer with a zigzag top edge and layered cover backgrounds, followed by multi-column information and a separate bottom section.
  * Slug: icecubo/footer-pro-template-5-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Two floors - matching background color, floating background balloon at the right.
- * Description: A two-section footer with matching background colors, balloon decoration.
+ * Description: A two-level footer with a matching-color background and a floating balloon accent on the right, above columns for about text and service and privacy links.
  * Slug: icecubo/footer-pro-template-9-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

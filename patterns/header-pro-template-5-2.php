@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Background Image plus SVG Sharp Shape Decor on the top, Call To Action on the left along the Image.
- * Description: A hero header built around a full-width background image, with the headline and call to action positioned as indicated by the layout.
+ * Description: A hero combining a headline, supporting text, and button with an image, followed by three feature columns. A sharp SVG accent decorates the top of the background image.
  * Slug: icecubo/header-pro-template-5-2
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

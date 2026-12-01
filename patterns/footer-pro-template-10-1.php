@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - matching background color, large border at the top.
- * Description: A two-section footer with matching background colors, a decorative top divider.
+ * Description: A two-level footer with a matching-color background and a prominent top border, followed by columns for about text and service and privacy links, social links, and a copyright row.
  * Slug: icecubo/footer-pro-template-10-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors - transit-dark background, spear border at the top.
- * Description: A three-section footer with dark background, a decorative top divider.
+ * Description: A three-level footer with a transit-dark background and a pointed decorative top edge. It includes a callout row, multi-column information and links, and a separate bottom section.
  * Slug: icecubo/footer-pro-template-3-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

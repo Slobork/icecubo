@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors - dark background, a horizontal line at the top of the bottom floor.
- * Description: A three-section footer with dark background, a decorative top divider.
+ * Description: A three-level footer with a dark transit-colored background and a separated bottom row. It combines a callout with a button, multi-column information and link lists, and a closing site and copyright row.
  * Slug: icecubo/footer-pro-template-1-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

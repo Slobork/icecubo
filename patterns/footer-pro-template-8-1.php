@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - transit dark background color, separator line at the top with a balloon in the middle.
- * Description: A two-section footer with dark background, a decorative top divider, balloon decoration.
+ * Description: A two-level transit-dark footer with a top divider and a balloon accent at its center, followed by columns for about text and service and privacy links.
  * Slug: icecubo/footer-pro-template-8-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

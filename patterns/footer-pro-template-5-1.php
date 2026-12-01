@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - dark background, broken lines separator at the top.
- * Description: A two-section footer with dark background, a decorative top divider.
+ * Description: A two-level dark footer with a broken-line decorative divider above columns for about text and service and privacy links.
  * Slug: icecubo/footer-pro-template-5-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call To Action and a Testimonial on top of the image. Curvy Background of the Wrapper Section.
- * Description: A hero header combining a prominent headline and call to action with the image and decorative background treatment described in the layout.
+ * Description: A hero placing a call to action and testimonial alongside an image, within a section with a curved background.
  * Slug: icecubo/header-pro-template-4-2
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

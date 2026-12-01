@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Background Image, Title and Subtitle on the left-bottom (Premium).
- * Description: A hero header built around a full-width background image, with the headline and call to action positioned as indicated by the layout.
+ * Description: A full-cover hero with the headline and supporting text positioned toward the lower left, plus a prominent image and call-to-action button. The site identity and navigation sit above the hero content.
  * Slug: icecubo/header-pro-template-1-1
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

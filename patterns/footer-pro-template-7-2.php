@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors - generic background color, separator line at the top and a fading background balloon.
- * Description: A three-section footer with a configurable background color, a decorative top divider, balloon decoration.
+ * Description: A three-level footer with a configurable background color, a top divider, and a fading balloon decoration. It includes multi-column information and a distinct lower section.
  * Slug: icecubo/footer-pro-template-7-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

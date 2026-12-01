@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Background Image As Parallax, Title and Subtitle centered (Premium).
- * Description: A hero header built around a full-width background image, with the headline and call to action positioned as indicated by the layout.
+ * Description: A parallax background-image hero with a centered headline and subtitle beneath the site identity and navigation.
  * Slug: icecubo/header-pro-template-1-2
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

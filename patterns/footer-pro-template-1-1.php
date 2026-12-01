@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Two Floors - Dark Background, with a horizontal line at the top.
- * Description: A two-section footer with dark background, a decorative top divider.
+ * Description: A two-level footer with a dark cover, a horizontal divider, and a three-column information area for an about section and links. The lower row holds the site title, copyright, and supporting text.
  * Slug: icecubo/footer-pro-template-1-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

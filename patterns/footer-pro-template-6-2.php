@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors - matching background color, square background box at the right.
- * Description: A three-section footer with matching background colors.
+ * Description: A three-level footer with a matching-color background and a square decorative panel on the right, followed by multi-column information and a separate lower section.
  * Slug: icecubo/footer-pro-template-6-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

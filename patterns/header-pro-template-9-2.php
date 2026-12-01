@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Large Title, Call To Action on the Left along the Image. Large Curvy Background Intersection and background balloons.
- * Description: A hero header pairing a large image with a prominent headline and call to action in an asymmetrical layout.
+ * Description: A hero with a large headline, supporting text, and call to action beside an image, framed by intersecting curved shapes and floating balloon decorations.
  * Slug: icecubo/header-pro-template-9-2
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

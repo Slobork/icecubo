@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Three floors - matching background color, large border at the top.
- * Description: A three-section footer with matching background colors, a decorative top divider.
+ * Description: A three-level footer with a matching-color background and prominent top border. Its callout button leads into multi-column about and link sections, with a distinct closing row.
  * Slug: icecubo/footer-pro-template-10-2
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer
