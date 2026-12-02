@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Placeholder for the IceCubo Pro version upgrade. 
- * Description: This pattern is used in the free version of the theme to encourage users to upgrade to the Pro version for additional patterns and features. Use this pattern to introduce the IceCubo Pro pattern collection to site owners.
+ * Description: This pattern is used in the free version of the theme to encourage users to upgrade to the Pro version for additional patterns and features.
  * Slug: icecubo/get-pro-patterns
  * Categories: hidden
  * Inserter: false

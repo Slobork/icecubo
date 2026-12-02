@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Placeholder for the IceCubo Pro license activation.
- * Description: This pattern is shown when the Pro plugin is activated but the license is not yet activated. Encourages users to activate their IceCubo Pro license. Use this pattern to direct site owners to activate the IceCubo Pro license.
+ * Description: This pattern is shown when the Pro plugin is activated but the license is not yet activated. Encourages users to activate their IceCubo Pro license.
  * Slug: icecubo/get-pro-activate-license
  * Categories: hidden
  * Inserter: false
