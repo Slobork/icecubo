@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call To Action and a Testimonial above the Image. Curvy Ending Background of the Wrapper Section.
- * Description: A hero with a headline, supporting text, and button alongside a testimonial above the image, framed by a curved section background.
+ * Description: A hero with a headline, supporting text, and button alongside a testimonial above the image, framed by a curved section background. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-7-1
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

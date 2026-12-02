@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Create a portfolio with a cover background and opacity applied.
- * Description: A portfolio layout featuring project imagery and a grid or gallery arrangement.
+ * Description: A portfolio layout featuring project imagery and a grid or gallery arrangement. Use this pattern to showcase completed work and help prospective clients understand the organization’s capabilities.
  * Slug: icecubo/portfolio-cover-bg-radial-gradient
  * Categories: icecubo-portfolio
  */

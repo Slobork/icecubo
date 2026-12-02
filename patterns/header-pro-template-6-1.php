@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Image on the Right along the Call To Action. Decorative Background Square Shapes.
- * Description: A two-column hero with the call to action and supporting text on the left and a large image on the right, accented by square background shapes.
+ * Description: A two-column hero with the call to action and supporting text on the left and a large image on the right, accented by square background shapes. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-6-1
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

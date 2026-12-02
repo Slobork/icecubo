@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Spread elements: Logo - nav.
- * Description: An overlay menu layout with the alignment, color treatment, and opening effect described in the title.
+ * Description: A site header with the logo and navigation arranged in a simple horizontal layout. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-basic
  * Categories: hidden
  * Inserter:false

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With a Hero Section. Background transit gradually from dark to primary color. Mix colors on the title and a clear call to action.
- * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
+ * Description: A hero with a gradual dark-to-primary background, a two-tone title, and a prominent call to action. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-hero-gradient-gradual-dark-primary
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

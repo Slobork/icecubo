@@ -6,7 +6,7 @@ if (! defined('ABSPATH') ) {
 /**
  * Title: 404 error content (2 columns).
  * Slug: icecubo/404-2columns
- * Description: A 404 error page with two columns, one for the error message and one for a search form.
+ * Description: A 404 error page with two columns, one for the error message and one for a search form. Use this pattern to help visitors recover from a missing page and continue browsing or search the site.
  * Categories: icecubo-404
  */
 ?>

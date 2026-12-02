@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Classic Blog - post's title first.
- * Description: A post-query layout showing post titles in the arrangement described by the title.
+ * Description: A post-query layout showing post titles in the arrangement described by the title. Use this pattern to surface relevant posts and make it easier for readers to discover more articles.
  * Slug: icecubo/template-index
  * Categories: hidden
  * Inserter: false

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: CTA along media
- * Description: A media alongside text layout with headings and supporting copy, action buttons, with spacing, borders, and background styling.
+ * Description: A media alongside text layout with headings and supporting copy, action buttons, with spacing, borders, and background styling. Use this pattern to focus attention on one offer and encourage visitors to inquire, sign up, or take another next step.
  * Slug: icecubo/box-cta-along-media
  * Categories: icecubo-box
  */

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials in columns with quote block.
- * Description: A multi-column testimonial layout pairing customer imagery with quote content; the title placement and border treatment vary by design.
+ * Description: A multi-column testimonial layout pairing customer imagery with quote content; the title placement and border treatment vary by design. Use this pattern to showcase customer feedback and build confidence in the service or product.
  * Slug: icecubo/testimonials-2nd
  * Categories: icecubo-testimonials
  */

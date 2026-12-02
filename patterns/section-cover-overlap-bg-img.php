@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover - Overlapping section with opacity and background image applied.
- * Description: A section using image or cover blocks, with overlap, alignment, and background styling.
+ * Description: A section using image or cover blocks, with overlap, alignment, and background styling. Use this pattern to pair a prominent visual with supporting information to draw attention to an important offering.
  * Slug: icecubo/section-cover-overlap-bg-img
  * Categories: icecubo-section
  */

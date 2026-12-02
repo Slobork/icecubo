@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call to Action - common elements.
- * Description: A call-to-action content group with a heading, supporting paragraph, and button.
+ * Description: A call-to-action content group with a heading, supporting paragraph, and button. Use this pattern to focus attention on one offer and encourage visitors to inquire, sign up, or take another next step.
  * Slug: icecubo/cta-common
  * Categories: icecubo-section
  */

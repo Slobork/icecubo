@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover overlapping section - image grid (with wide layout).
- * Description: A section using image or cover blocks, with overlap, alignment, and background styling.
+ * Description: A section using image or cover blocks, with overlap, alignment, and background styling. Use this pattern to present visual work or product imagery in an engaging, easy-to-browse layout.
  * Slug: icecubo/section-cover-overlap-img-grid
  * Categories: icecubo-section
  */

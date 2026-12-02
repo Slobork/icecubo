@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Background Image, Left Aligned Call To Action Encompassed in a Transparent Group.
- * Description: A full-background-image hero with a left-aligned headline, supporting text, and button inside a translucent content panel.
+ * Description: A full-background-image hero with a left-aligned headline, supporting text, and button inside a translucent content panel. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-2-2
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

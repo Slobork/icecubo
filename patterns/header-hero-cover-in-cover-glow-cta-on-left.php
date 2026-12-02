@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With A Hero Section - Title And List Features With A Call To Action Along The Image.
- * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons, a feature list.
+ * Description: A hero pairing a feature list and call to action with an image, over a glowing layered cover. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-hero-cover-in-cover-glow-cta-on-left
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

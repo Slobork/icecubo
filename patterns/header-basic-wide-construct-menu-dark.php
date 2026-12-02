@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header inner: Spread elements: Logo - nav (Dark menu color).
- * Description: A site header centered on the logo and navigation, with the menu alignment and visual treatment described in the title.
+ * Description: A site header centered on the logo and navigation, with the menu alignment and visual treatment described in the title. Use this pattern to identify the site and give visitors clear access to its main navigation.
  * Slug: icecubo/header-basic-wide-construct-menu-dark
  * Categories: hidden
  */

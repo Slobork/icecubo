@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Breadcrumbs conditional pattern.
- * Description: A conditional breadcrumb navigation element.
+ * Description: A conditional breadcrumb navigation element. Use this pattern to show visitors where the current page sits within the site hierarchy.
  * Slug: icecubo/breadcrumbs
  * Categories: hidden
  */

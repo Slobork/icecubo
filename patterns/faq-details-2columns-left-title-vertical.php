@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - FAQ with details block - Large vertical title on the left
- * Description: A FAQ layout using expandable details items.
+ * Description: A FAQ layout using expandable details items. Use this pattern to answer common questions and help visitors make an informed decision.
  * Slug: icecubo/faq-details-2columns-left-title-vertical
  * Categories: icecubo-faq
  */

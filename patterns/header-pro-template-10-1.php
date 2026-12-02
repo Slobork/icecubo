@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Large Title, Call To Action on the Left along the Rounded Image. Curvy Ending Background on the left bottom (Premium).
- * Description: A hero with a large headline and call to action on the left, a rounded image alongside, and a curving background that finishes at the lower left.
+ * Description: A hero with a large headline and call to action on the left, a rounded image alongside, and a curving background that finishes at the lower left. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-10-1
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

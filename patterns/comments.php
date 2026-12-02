@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Comments.
- * Description: A comments area with a comments heading, comment entries, author details, and pagination.
+ * Description: A comments area with a comments heading, comment entries, author details, and pagination. Use this pattern to let readers follow the discussion and participate in the conversation.
  * Slug: icecubo/comments
  * Categories: hidden
  * Inserter: false

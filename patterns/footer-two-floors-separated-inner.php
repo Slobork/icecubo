@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Two floors (separated) - inner content.
- * Description: The inner content for the footers. Arranged in the number of sections described in the title, with a site logo or title, navigation links, social links and its stated background or divider treatment.
+ * Description: The inner content for the footers. Arranged in the number of sections described in the title, with a site logo or title, navigation links, social links and its stated background or divider treatment. Use this pattern to close the page with useful site information and links that help visitors find their next destination.
  * Slug: icecubo/footer-two-floors-separated-inner
  * Inserter: false
  * Categories: hidden

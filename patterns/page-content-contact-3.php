@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Contact page content (3).
- * Description: A page composition combining the sections and layout described in the title.
+ * Description: A page composition combining the sections and layout described in the title. Use this pattern to make it easy for visitors to reach the organization and take the next step toward an inquiry.
  * Slug: icecubo/page-content-contact-3
  * Categories: icecubo-page-contact
  */

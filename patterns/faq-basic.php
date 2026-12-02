@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Basic FAQ in columns.
- * Description: A FAQ layout using question-and-answer content.
+ * Description: A FAQ layout using question-and-answer content. Use this pattern to answer common questions and help visitors make an informed decision.
  * Slug: icecubo/faq-basic
  * Categories: icecubo-faq
  */

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials with a sharp splitted background cover.
- * Description: A testimonial layout with grouped testimonial content.
+ * Description: A testimonial layout with grouped testimonial content. Use this pattern to showcase customer feedback and build confidence in the service or product.
  * Slug: icecubo/testimonials-cover-gradient-sharp
  * Categories: icecubo-testimonials
  */

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Gradient Shading Background. Menu Left Alignment with Closer Button on the Right.
- * Description: A gradient-shaded navigation overlay with a left-aligned vertical menu and a close control on the right. The overlay fades in.
+ * Description: A gradient-shaded navigation overlay with a left-aligned vertical menu and a close control on the right. The overlay fades in. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-3
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

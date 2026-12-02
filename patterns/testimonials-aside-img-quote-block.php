@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials in columns with image and stars on one side, and quote block on the other.
- * Description: A multi-column testimonial layout pairing an image and star rating with a quote block.
+ * Description: A multi-column testimonial layout pairing an image and star rating with a quote block. Use this pattern to showcase customer feedback and build confidence in the service or product.
  * Slug: icecubo/testimonials-aside-image-quote-block
  * Categories: icecubo-testimonials
  */

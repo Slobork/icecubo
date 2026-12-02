@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Cover image on right side, call to action on the other side.
- * Description: A section using image or cover blocks, columns, with overlap, alignment, and background styling.
+ * Description: A section using image or cover blocks, columns, with overlap, alignment, and background styling. Use this pattern to explain a key offering or benefit and lead visitors toward further details or action.
  * Slug: icecubo/section-columns-feature-1cta-2cover
  * Categories: icecubo-section
  */

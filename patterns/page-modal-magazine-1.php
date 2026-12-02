@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Magazine Style 1.
- * Description: A page composition combining the sections and layout described in the title.
+ * Description: A page composition combining the sections and layout described in the title. Use this pattern to present editorial content in a magazine-style layout and lead readers to featured stories.
  * Slug: icecubo/page-modal-magazine-1
  * Categories: hidden
  * Inserter: false

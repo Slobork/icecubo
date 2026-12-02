@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: Logo between nav links, centered.
- * Description: A site header centered on the logo and navigation, with the menu alignment and visual treatment described in the title.
+ * Description: A site header centered on the logo and navigation, with the menu alignment and visual treatment described in the title. Use this pattern to identify the site and give visitors clear access to its main navigation.
  * Slug: icecubo/header-logo-between-nav-centered
  * Categories: icecubo-header
  * Block Types: core/template-part/header

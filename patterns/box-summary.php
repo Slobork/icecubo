@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Summary box
- * Description: A grouped content area with headings and supporting copy, with spacing, borders, and background styling.
+ * Description: A grouped content area with headings and supporting copy, with spacing, borders, and background styling. Use this pattern to surface the key points of a page or article for quick reference.
  * Slug: icecubo/box-summary
  * Categories: icecubo-box
  */

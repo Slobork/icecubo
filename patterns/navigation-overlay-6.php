@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Light Background with Fade Up Animation. Aligned Right.
- * Description: A light navigation overlay with a right-aligned vertical menu that fades upward as it appears, over a diagonal gradient cover.
+ * Description: A light navigation overlay with a right-aligned vertical menu that fades upward as it appears, over a diagonal gradient cover. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-6
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

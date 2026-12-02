@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Posts with separator. High featured image aside in its column.
- * Description: A post-query layout showing featured images, post titles in the arrangement described by the title.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title. Use this pattern to surface relevant posts and make it easier for readers to discover more articles.
  * Slug: icecubo/query-classic-with-separator-featured-img-aside-in-column
  * Categories: icecubo-query
  * Block Types: core/query

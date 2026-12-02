@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Offset split posts: 1st prominent column with image the top. 2nd list with featured image aside.
- * Description: 1st column - 2 items, 0 offset; 2nd column - 3 items, 2 offset.
+ * Description: 1st column - 2 items, 0 offset; 2nd column - 3 items, 2 offset. Use this pattern to surface relevant posts and make it easier for readers to discover more articles.
  * Slug: icecubo/query-magazine-intro-split-columns-1img-top-2featured-img-aside
  * Categories: icecubo-query-magazine-intro
  */

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Project info (1).
- * Description: A section using columns, with overlap, alignment, and background styling.
+ * Description: A section using columns, with overlap, alignment, and background styling. Use this pattern to summarize a project’s scope, services, and other key details for prospective clients.
  * Slug: icecubo/section-columns-project-info-1
  * Categories: icecubo-section
  */

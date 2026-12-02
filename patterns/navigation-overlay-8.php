@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Dark with Scaling Animation from the Top. Classy Transparent Focus. Aligned center.
- * Description: A dark navigation overlay with a centered vertical menu and a top-down scale-in entrance, set against a transparent radial gradient.
+ * Description: A dark navigation overlay with a centered vertical menu and a top-down scale-in entrance, set against a transparent radial gradient. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-8
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

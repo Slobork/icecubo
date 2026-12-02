@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: Spread elements: Logo - nav - social icons.
- * Description: A site header pairing navigation with social links and the alignment and color treatment described in the title.
+ * Description: A site header pairing navigation with social links and the alignment and color treatment described in the title. Use this pattern to identify the site and give visitors clear access to its main navigation.
  * Slug: icecubo/header-basic-wide-logo-nav-soc
  * Categories: icecubo-header
  * Block Types: core/template-part/header

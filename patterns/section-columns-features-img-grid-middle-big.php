@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Grid by alternating images, middle one large.
- * Description: A feature section using columns, image or media blocks.
+ * Description: A feature section using columns, image or media blocks. Use this pattern to explain a key offering or benefit and lead visitors toward further details or action.
  * Slug: icecubo/section-columns-features-img-grid-middle-big
  * Categories: icecubo-section
  */

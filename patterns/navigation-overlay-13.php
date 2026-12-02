@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Mix Matching and Complex Matching Gradient Colors. Top-right Scaling Animation. Large Curved Left Edge. Aligned left.
- * Description: A left-aligned vertical navigation overlay with a large curved edge and matching gradient colors. The overlay scales in from the top right, and its close control flips into view.
+ * Description: A left-aligned vertical navigation overlay with a large curved edge and matching gradient colors. The overlay scales in from the top right, and its close control flips into view. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-13
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

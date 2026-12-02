@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Pricing boxes colorized 5
- * Description: A pricing section with plan columns and the intro or color treatment described in the title.
+ * Description: A pricing section with plan columns and the intro or color treatment described in the title. Use this pattern to help visitors compare plans and choose an option that fits their needs.
  * Slug: icecubo/pricing-colorized-5
  * Categories: icecubo-pricing
  */

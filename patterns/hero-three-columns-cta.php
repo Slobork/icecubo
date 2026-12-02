@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Three columns with images and buttons as placeholders.
- * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons. Use this pattern to make the page’s main message and offering clear and guide visitors toward an action.
  * Slug: icecubo/hero-three-columns-img-btn-cta
  * Categories: icecubo-hero
  */

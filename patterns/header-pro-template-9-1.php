@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Large Title, Call To Action on the Left along the Image. Background glowing above and background balloons.
- * Description: A hero with a large headline, supporting text, and call to action beside an image, with a glow above and floating balloon decorations.
+ * Description: A hero with a large headline, supporting text, and call to action beside an image, with a glow above and floating balloon decorations. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-9-1
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

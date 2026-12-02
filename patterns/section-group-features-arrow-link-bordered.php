@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features at the bottom of the group (Minimal bordered and arrow link).
- * Description: A feature section using grouped feature content.
+ * Description: A feature section using grouped feature content. Use this pattern to explain the benefits and qualities that distinguish the offering.
  * Slug: icecubo/section-group-features-arrow-link-bordered
  * Categories: icecubo-section
  */

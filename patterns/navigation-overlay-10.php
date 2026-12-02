@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Light with Scaling Animation from the Top Right. Aligned right.
- * Description: A light navigation overlay with a right-aligned vertical menu that scales in from the top right over a radial gradient cover.
+ * Description: A light navigation overlay with a right-aligned vertical menu that scales in from the top right over a radial gradient cover. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-10
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

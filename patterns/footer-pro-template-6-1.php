@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - matching background color, double separator line at the top.
- * Description: A two-level footer with a matching-color background and a double-line divider above the about, service, and privacy columns.
+ * Description: A two-level footer with a matching-color background and a double-line divider above the about, service, and privacy columns. Use this pattern to close the page with useful site information and links that help visitors find their next destination.
  * Slug: icecubo/footer-pro-template-6-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

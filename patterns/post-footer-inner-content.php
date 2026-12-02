@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer basic.
- * Description: A post metadata or footer element arranged with the alignment and styling described in the title.
+ * Description: A post metadata or footer element arranged with the alignment and styling described in the title. Use this pattern to close an article with supporting information and guide readers to related site content.
  * Slug: icecubo/post-footer-inner-content
  * Categories: hidden
  * Inserter: false

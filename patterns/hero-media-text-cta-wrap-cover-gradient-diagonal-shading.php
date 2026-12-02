@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Media and text as a call to action placeholder. Diagonal shading transit cover background.
- * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons. Use this pattern to make the page’s main message and offering clear and guide visitors toward an action.
  * Slug: icecubo/hero-meadia-text-cta-wrap-cover-gradient-diagonal-shading
  * Categories: icecubo-hero
  */

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Background cover image and a testimonial box.
- * Description: An image-led header layout with a prominent image or cover area.
+ * Description: An image-led header layout with a prominent image or cover area. Use this pattern to make the page’s main message and offering clear and guide visitors toward an action.
  * Slug: icecubo/hero-bg-img-inside-box-testimonial
  * Categories: icecubo-hero
  */

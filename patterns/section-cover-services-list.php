@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover - List Of Services With A Booking Button.
- * Description: A section using image or cover blocks, action buttons, with overlap, alignment, and background styling.
+ * Description: A section using image or cover blocks, action buttons, with overlap, alignment, and background styling. Use this pattern to present available services clearly and encourage visitors to book or inquire.
  * Slug: icecubo/section-cover-services-list
  * Categories: icecubo-section
  */

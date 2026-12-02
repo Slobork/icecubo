@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Mix Matching and Primary Colors with Scaling Horizontal Animation. Aligned Center.
- * Description: A centered vertical navigation overlay with a horizontal scale-in entrance, a close control, and a blended matching-color gradient background.
+ * Description: A centered vertical navigation overlay with a horizontal scale-in entrance, a close control, and a blended matching-color gradient background. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-4
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

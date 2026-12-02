@@ -6,7 +6,7 @@ if (! defined('ABSPATH') ) {
 /**
  * Title: Author box - 2 columns
  * Slug: icecubo/box-author-2columns
- * Description: A box with author information and social links, displayed in two columns.
+ * Description: A box with author information and social links, displayed in two columns. Use this pattern to identify the writer and help readers find the author’s other social profiles.
  * Categories: icecubo-box
  */
 ?>

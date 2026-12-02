@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With a Hero Section. Background light glow from primary color to transparent.
- * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
+ * Description: A hero with a soft primary-color glow that fades to transparency. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-hero-gradient-rushly-primary-transparent
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

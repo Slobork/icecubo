@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover overlapping section - pricing.
- * Description: A section using image or cover blocks, with overlap, alignment, and background styling.
+ * Description: A section using image or cover blocks, with overlap, alignment, and background styling. Use this pattern to compare service or product plans and help visitors select an option.
  * Slug: icecubo/section-cover-overlap-pricing
  * Categories: icecubo-section
  */

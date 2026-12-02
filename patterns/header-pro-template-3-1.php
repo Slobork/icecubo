@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Square Image and a List of Features Aside with a Call To Action. Curvy Ending Background.
- * Description: A hero with a square image beside a headline, supporting text, feature list, and call-to-action button, framed by a curved section background.
+ * Description: A hero with a square image beside a headline, supporting text, feature list, and call-to-action button, framed by a curved section background. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-3-1
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With a Hero Section. Background Image As A Cover (Light Image, Dark Text Set). Call To Action On The Left.
- * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons.
+ * Description: A full-cover hero for a light background image, with dark text and a left-aligned call to action. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-hero-cover-full-img-light-cta-left
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

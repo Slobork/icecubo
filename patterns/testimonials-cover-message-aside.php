@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials with a cover message aside.
- * Description: A testimonial layout with a multi-column arrangement.
+ * Description: A testimonial layout with a multi-column arrangement. Use this pattern to showcase customer feedback and build confidence in the service or product.
  * Slug: icecubo/testimonials-cover-message-aside
  * Categories: icecubo-testimonials
  */

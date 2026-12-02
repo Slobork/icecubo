@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: Spread elements: Logo - nav (Default for most templates).
- * Description: An overlay menu layout with the alignment, color treatment, and opening effect described in the title.
+ * Description: A wide site header that spreads the logo and navigation across the available width. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-basic-wide
  * Categories: icecubo-header
  * Block Types: core/template-part/header

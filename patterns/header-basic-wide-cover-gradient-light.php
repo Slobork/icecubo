@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: Spread elements: Logo - nav. Light background transit to transparent.
- * Description: An overlay menu layout with the alignment, color treatment, and opening effect described in the title.
+ * Description: A wide site header that spreads the logo and navigation over a light background that fades to transparent. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-basic-wide-cover-gradient-light
  * Categories: icecubo-header
  * Block Types: core/template-part/header

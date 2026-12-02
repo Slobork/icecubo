@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Featured image as a cover.
- * Description: A post metadata or footer element arranged with the alignment and styling described in the title.
+ * Description: A post metadata or footer element arranged with the alignment and styling described in the title. Use this pattern to orient readers before the article and establish its title and featured imagery.
  * Slug: icecubo/post-header-featured-img-as-cover
  * Categories: icecubo-post-header
  */

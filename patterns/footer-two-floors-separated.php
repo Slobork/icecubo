@@ -6,7 +6,7 @@ if (! defined('ABSPATH')) {
 /**
  * Title: Footer: Two floors - Separated.
  * Slug: icecubo/footer-2floors-separated
- * Description: Footer with two floors separated with a border. The upper floor contains the company information and resources of links, while the lower floor contains the logo, navigation, and social media icons.
+ * Description: Footer with two floors separated with a border. The upper floor contains the company information and resources of links, while the lower floor contains the logo, navigation, and social media icons. Use this pattern to close the page with useful site information and links that help visitors find their next destination.
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer
  */

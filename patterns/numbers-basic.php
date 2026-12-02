@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Numbers in columns.
- * Description: A statistics section presenting figures in the column or cover layout described in the title.
+ * Description: A statistics section presenting figures in the column or cover layout described in the title. Use this pattern to make key results or milestones easy to scan and use them to support the organization’s credibility.
  * Slug: icecubo/numbers-basic
  * Categories: icecubo-numbers
  */

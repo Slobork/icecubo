@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Footer: Two floors - transit-dark background, border at the top with semi-balloons.
- * Description: A two-level footer with a transit-dark background, a decorative top edge with semicircle shapes, and a multi-column information area for about text and service and privacy links.
+ * Description: A two-level footer with a transit-dark background, a decorative top edge with semicircle shapes, and a multi-column information area for about text and service and privacy links. Use this pattern to close the page with useful site information and links that help visitors find their next destination.
  * Slug: icecubo/footer-pro-template-3-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

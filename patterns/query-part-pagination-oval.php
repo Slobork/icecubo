@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Query pagination.
- * Description: A post-query layout showing pagination in the arrangement described by the title.
+ * Description: A post-query layout showing pagination in the arrangement described by the title. Use this pattern to help readers move through additional pages of posts.
  * Slug: icecubo/query-part-pagination-oval
  * Categories: hidden
  * Inserter: false

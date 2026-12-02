@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call To Action on the Left along the Image. Large Curvy Background Intersections.
- * Description: A hero pairing left-aligned text, a feature list, and a call-to-action button with a large image. Curved background shapes intersect around the content.
+ * Description: A hero pairing left-aligned text, a feature list, and a call-to-action button with a large image. Curved background shapes intersect around the content. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-10-2
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

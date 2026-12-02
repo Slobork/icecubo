@@ -5,7 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Common header group - Featured image at bottom.
- * Description: A post layout element combining the featured image with the placement and background treatment described in the title.
+ * Description: A post layout element combining the featured image with the placement and background treatment described in the title. Use this pattern to orient readers before the article and establish its title and featured imagery.
  * Slug: icecubo/post-header-basic
  * Categories: icecubo-post-header
  */
