@@ -4,7 +4,7 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title:Background Image, Centered Call To Action.
+ * Title:Background Image, Centered Call To Action (Premium).
  * Description: A full-background-image hero with a centered headline, supporting text, and call-to-action button beneath the site navigation. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-2-1
  * Categories: icecubo-headerhero

@@ -4,7 +4,7 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Background Image, Call To Action on left.
+ * Title: Background Image, Call To Action on left (Premium).
  * Description: A background-image hero with a left-aligned headline, supporting text, feature list, and call-to-action button. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-4-1
  * Categories: icecubo-headerhero

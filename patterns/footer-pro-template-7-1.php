@@ -4,7 +4,7 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Footer: Two floors - generic background color, double separator line at the top.
+ * Title: Footer: Two floors - generic background color, double separator line at the top (Premium).
  * Description: A two-level footer with a configurable background color and double-line top divider, above columns for about text and service and privacy links. Use this pattern to close the page with useful site information and links that help visitors find their next destination.
  * Slug: icecubo/footer-pro-template-7-1
  * Categories: icecubo-footer

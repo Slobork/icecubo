@@ -4,7 +4,7 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Image on the Right along the Call To Action. Decorative Background Square Shapes.
+ * Title: Image on the Right along the Call To Action. Decorative Background Square Shapes (Premium).
  * Description: A two-column hero with the call to action and supporting text on the left and a large image on the right, accented by square background shapes. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-6-1
  * Categories: icecubo-headerhero
