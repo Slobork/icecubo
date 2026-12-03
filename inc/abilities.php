@@ -704,25 +704,29 @@ if (! function_exists('icecubo_register_abilities') ) {
                             'animations'      => [
                                 'type'  => 'array',
                                 'items' => [ 'type' => 'string' ],
+                                'description' => __( 'List of available animation classes.', 'icecubo' ),
                             ],
                             'speed' => [
                                 'type'                 => 'object',
                                 'additionalProperties' => [ 'type' => 'string' ],
+                                'description' => __( 'Animation speed CSS class suffix.', 'icecubo' ),
                             ],
                             'delay' => [
                                 'type'                 => 'object',
                                 'additionalProperties' => [ 'type' => 'string' ],
+                                'description' => __( 'Animation delay CSS class suffix.', 'icecubo' ),
                             ],
                             'animation_repeat' => [
                                 'type'                 => 'object',
                                 'additionalProperties' => [ 'type' => 'string' ],
+                                'description' => __( 'Animation repeat CSS class suffix.', 'icecubo' ),
                             ],
                         ],
                         'required' => [ 'globally_active', 'animations', 'speed', 'delay', 'animation_repeat' ],
                     ],
                 ],
                 'required' => [ 'result' ],
-                'description' => __( 'The result is an object containing the animation values. These values can be used to construct the animation. Animation can be added as additional classes to any block, usage example: "anim-bounce fast del1 animrep". Property "globally_active" checks if the animation is enabled over the site (means CSS files are loaded), other properties can be used to construct the animation.', 'icecubo' ),
+                'description' => __( 'The result is an object containing the animation values. Property "globally_active" checks if the animation is enabled over the site (means CSS files are loaded), other properties can be used to construct the animation. The property values can be used to construct the animation. Animation can be added as additional classes to any block. Utilize one value of each property, though the only required property is the animations\' value, i.e. the class of the animation. Usage example, add to the block as additional CSS classes: "anim-bounce fast del1 animrep".', 'icecubo' ),
             ],
         ) );
 
