@@ -310,7 +310,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                 'properties' => [
                     'prefix' => [
                         'type'        => 'string',
-                        'description' => __( 'Choose "ice" (default) for styles with the IceCubo prefix, "other" for styles without it, "all" for every style, or "custom" to filter by custom_prefix.', 'icecubo' ),
+                        'description' => __( 'Get the additional styles for blocks, besides the default ones. Choose "ice" (default) for styles with the IceCubo prefix, "other" for styles without it, "all" for every style, or "custom" to filter by custom_prefix.', 'icecubo' ),
                         'enum'        => [ 'ice', 'other', 'all', 'custom' ],
                         'default'     => 'ice',
                     ],
@@ -342,7 +342,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                     ],
                 ],
                 'required' => [ 'result' ],
-                'description' => __( 'The result is an object where each key is a block name (slug) and its value is another object containing matching styles for that block. Each style object contains the style name, label, and source.', 'icecubo' ),
+                'description' => __( 'The result is an object where each key is a block name (slug) and its value is another object containing matching styles for that block. Each style object contains the style name, label, and source. These are the additional styles besides the default ones that every block has.', 'icecubo' ),
             ],
         ));
 
@@ -863,8 +863,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                         ),
                     ),
                     'required' => array( 'result' ),
-                    'description' => __( 'The current availability of each IceCubo design template.', 'icecubo' ),
-                ),
+                    'description' => __( 'The result maps each design template to its current availability. A value of true means its associated patterns (full-page and sections) are available in the Site Editor and Post/Page Editor; false means they are unavailable.', 'icecubo' ),                ),
             ) );
 
             wp_register_ability( 'icecubo/navigation-global-style', array(
