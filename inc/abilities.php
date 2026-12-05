@@ -901,7 +901,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                             'default'     => 'list',
                             'description' => __( 'Use list to read current state of global classes and available choices, update to update classes applied site-wide, or reset to clear the global classes.', 'icecubo' ),
                         ),
-                        'basic-nav-style' => array(
+                        'basic_nav_style' => array(
                             'type'        => 'string',
                             'enum'        => array( '', 'icecubo-nav-hovers-bottom', 'icecubo-nav-hovers-standard', 'icecubo-nav-hovers-2', 'icecubo-nav-hovers-top' ),
                             'default'     => '',
@@ -958,7 +958,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                                 'available_classes' => array(
                                     'type' => 'object',
                                     'properties' => array(
-                                        'basic-nav-style' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                        'basic_nav_style' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                         'overlay_button' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                         'hover_effect' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                         'hover_effect_size' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
@@ -969,6 +969,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                                 ),
                             ),
                             'required' => array( 'mode', 'global_classes', 'available_classes' ),
+                            'description' => __( 'Lists navigation style options that can be added as additional classes to navigation block. You can also update these as global classes to all navigation blocks or reset them. Apply globally or generate classes for an individual block use. In the real usage, options hover_effect, hover_effect_size, hover_effect_speed need basic_nav_style to be defined.', 'icecubo' ),
                         ),
                     ),
                     'required' => array( 'result' ),
@@ -1718,7 +1719,7 @@ if (icecubo_check_license() != false) {
             $mode  = isset( $input['mode'] ) ? $input['mode'] : 'list';
 
             $available_classes = array(
-                'basic-nav-style' => array(
+                'basic_nav_style' => array(
                     'icecubo-nav-hovers-bottom'   => __( 'Hover bottom', 'icecubo' ),
                     'icecubo-nav-hovers-standard' => __( 'Hover standard', 'icecubo' ),
                     'icecubo-nav-hovers-2'        => __( 'Hover top + bottom', 'icecubo' ),
