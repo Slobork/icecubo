@@ -193,7 +193,7 @@ if ( ! function_exists( 'icecubo_register_settings' ) ) {
             );
             add_settings_field(
                 'navigation_class_1',
-                esc_html__('Navigation overlay button', 'icecubo'),
+                esc_html__('Navigation Hover Style', 'icecubo'),
                 'icecubo_settings_navigation_select_class_1_callback',
                 $tab_settings,
                 'section_navigation'
@@ -221,15 +221,22 @@ if ( ! function_exists( 'icecubo_register_settings' ) ) {
             );
             add_settings_field(
                 'navigation_class_5',
-                esc_html__('Submenu style', 'icecubo'),
+                esc_html__('Navigation overlay button', 'icecubo'),
                 'icecubo_settings_navigation_select_class_5_callback',
                 $tab_settings,
                 'section_navigation'
             );
             add_settings_field(
                 'navigation_class_6',
-                esc_html__('Submenu animation', 'icecubo'),
+                esc_html__('Submenu style', 'icecubo'),
                 'icecubo_settings_navigation_select_class_6_callback',
+                $tab_settings,
+                'section_navigation'
+            );
+            add_settings_field(
+                'navigation_class_7',
+                esc_html__('Submenu animation', 'icecubo'),
+                'icecubo_settings_navigation_select_class_7_callback',
                 $tab_settings,
                 'section_navigation'
             );
@@ -574,12 +581,12 @@ function icecubo_settings_animations_select_time_speed_callback() {
     // This isn't saving to the database since it's only used for the on-screen classes generation.
 
     echo '<select name="icecubo_animations_select_time_speed">';
-    echo '<option value="" ' . selected('', '', false) . '>Normal</option>';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('Normal', 'icecubo') .'</option>';
     
-    echo '<option value="fastest" ' . selected('', 'fastest', false) . '>fastest</option>';
-    echo '<option value="fast" ' . selected('', 'fast', false) . '>fast</option>';
-    echo '<option value="slow" ' . selected('', 'slow', false) . '>slow</option>';
-    echo '<option value="slowest" ' . selected('', 'slowest', false) . '>slowest</option>';
+    echo '<option value="fastest" ' . selected('', 'fastest', false) . '>'. esc_html__('fastest', 'icecubo') .'</option>';
+    echo '<option value="fast" ' . selected('', 'fast', false) . '>'. esc_html__('fast', 'icecubo') .'</option>';
+    echo '<option value="slow" ' . selected('', 'slow', false) . '>'. esc_html__('slow', 'icecubo') .'</option>';
+    echo '<option value="slowest" ' . selected('', 'slowest', false) . '>'. esc_html__('slowest', 'icecubo') .'</option>';
     echo '</select>';
 }
 
@@ -588,14 +595,14 @@ function icecubo_settings_animations_select_time_delay_callback() {
     // This isn't saving to the database since it's only used for the on-screen classes generation.
 
     echo '<select name="icecubo_animations_select_time_delay">';
-    echo '<option value="" ' . selected('', '', false) . '>No Delay</option>';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('No Delay', 'icecubo') .'</option>';
     
-    echo '<option value="del025" ' . selected('', 'del025', false) . '>Delay 250 ms</option>';
-    echo '<option value="del05" '  . selected('', 'del05',  false) . '>Delay 500 ms</option>';
-    echo '<option value="del075" ' . selected('', 'del075', false) . '>Delay 750 ms</option>';
-    echo '<option value="del1" '   . selected('', 'del1', false)   . '>Delay 1s</option>';
-    echo '<option value="del2" '   . selected('', 'del2', false)   . '>Delay 2s</option>';
-    echo '<option value="del3" '   . selected('', 'del3', false)   . '>Delay 3s</option>';
+    echo '<option value="del025" ' . selected('', 'del025', false) . '>'. esc_html__('Delay 250 ms', 'icecubo') .'</option>';
+    echo '<option value="del05" '  . selected('', 'del05',  false) . '>'. esc_html__('Delay 500 ms', 'icecubo') .'</option>';
+    echo '<option value="del075" ' . selected('', 'del075', false) . '>'. esc_html__('Delay 750 ms', 'icecubo') .'</option>';
+    echo '<option value="del1" '   . selected('', 'del1', false)   . '>'. esc_html__('Delay 1s', 'icecubo') .'</option>';
+    echo '<option value="del2" '   . selected('', 'del2', false)   . '>'. esc_html__('Delay 2s', 'icecubo') .'</option>';
+    echo '<option value="del3" '   . selected('', 'del3', false)   . '>'. esc_html__('Delay 3s', 'icecubo') .'</option>';
     echo '</select>';
 }
 
@@ -633,10 +640,12 @@ function icecubo_settings_navigation_select_class_1_callback() {
     // This isn't saving to the database since it's only used for the on-screen classes generation.
 
     echo '<select name="icecubo_navigation_select_class_1">';
-    echo '<option value="" ' . selected('', '', false) . '>Default</option>';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('None', 'icecubo') .'</option>';
     
-    echo '<option value="ice-modal-button-round" ' . selected('', 'ice-modal-button-round', false) . '>Round</option>';
-    echo '<option value="ice-modal-button-square" ' . selected('', 'ice-modal-button-square', false) . '>Square</option>';
+    echo '<option value="icecubo-nav-hovers-standard" ' . selected('', 'icecubo-nav-hovers-standard', false) . '>'. esc_html__('Hover Standard', 'icecubo') .'</option>';
+    echo '<option value="icecubo-nav-hovers-top" ' . selected('', 'icecubo-nav-hovers-top', false) . '>'. esc_html__('Hover Top', 'icecubo') .'</option>';
+    echo '<option value="icecubo-nav-hovers-bottom" ' . selected('', 'icecubo-nav-hovers-bottom', false) . '>'. esc_html__('Hover Bottom', 'icecubo') .'</option>';
+    echo '<option value="icecubo-nav-hovers-2" ' . selected('', 'icecubo-nav-hovers-2', false) . '>'. esc_html__('Hover Top + Bottom', 'icecubo') .'</option>';
     echo '</select>';
 }
 
@@ -645,12 +654,12 @@ function icecubo_settings_navigation_select_class_2_callback() {
     // This isn't saving to the database since it's only used for the on-screen classes generation.
 
     echo '<select name="icecubo_navigation_select_class_2">';
-    echo '<option value="" ' . selected('', '', false) . '>None</option>';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('None', 'icecubo') .'</option>';
     
-    echo '<option value="ice-hover-transit-from-left" ' . selected('', 'ice-hover-transit-from-left', false) . '>Transit from left</option>';
-    echo '<option value="ice-hover-transit-from-right" ' . selected('', 'ice-hover-transit-from-right', false) . '>Transit from right</option>';
-    echo '<option value="ice-hover-transit-from-center" ' . selected('', 'ice-hover-transit-from-center', false) . '>Transit from center</option>';
-    echo '<option value="ice-hover-transit-pulse" ' . selected('', 'ice-hover-transit-pulse', false) . '>Pulse</option>';
+    echo '<option value="ice-hover-transit-from-left" ' . selected('', 'ice-hover-transit-from-left', false) . '>'. esc_html__('Transit from left', 'icecubo') .'</option>';
+    echo '<option value="ice-hover-transit-from-right" ' . selected('', 'ice-hover-transit-from-right', false) . '>'. esc_html__('Transit from right', 'icecubo') .'</option>';
+    echo '<option value="ice-hover-transit-from-center" ' . selected('', 'ice-hover-transit-from-center', false) . '>'. esc_html__('Transit from center', 'icecubo') .'</option>';
+    echo '<option value="ice-hover-transit-pulse" ' . selected('', 'ice-hover-transit-pulse', false) . '>'. esc_html__('Pulse', 'icecubo') .'</option>';
     echo '</select>';
 
 }
@@ -660,9 +669,9 @@ function icecubo_settings_navigation_select_class_3_callback() {
     // This isn't saving to the database since it's only used for the on-screen classes generation.
 
     echo '<select name="icecubo_navigation_select_class_3">';
-    echo '<option value="" ' . selected('', '', false) . '>Default</option>';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('Default', 'icecubo') .'</option>';
     
-    echo '<option value="ice-hov-huge" ' . selected('', 'ice-hov-huge', false) . '>Huge</option>';
+    echo '<option value="ice-hov-huge" ' . selected('', 'ice-hov-huge', false) . '>'. esc_html__('Huge', 'icecubo') .'</option>';
     echo '</select>';
 
 }
@@ -672,9 +681,9 @@ function icecubo_settings_navigation_select_class_4_callback() {
     // This isn't saving to the database since it's only used for the on-screen classes generation.
 
     echo '<select name="icecubo_navigation_select_class_4">';
-    echo '<option value="" ' . selected('', '', false) . '>Default</option>';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('Default', 'icecubo') .'</option>';
     
-    echo '<option value="ice-hov-slow" ' . selected('', 'ice-hov-slow', false) . '>Slow</option>';
+    echo '<option value="ice-hov-slow" ' . selected('', 'ice-hov-slow', false) . '>'. esc_html__('Slow', 'icecubo') .'</option>';
     echo '</select>';
 
 }
@@ -684,30 +693,42 @@ function icecubo_settings_navigation_select_class_5_callback() {
     // This isn't saving to the database since it's only used for the on-screen classes generation.
 
     echo '<select name="icecubo_navigation_select_class_5">';
-    echo '<option value="" ' . selected('', '', false) . '>None</option>';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('None', 'icecubo') .'</option>';
     
-    echo '<option value="ice-submenu-shade-natural" ' . selected('', 'ice-submenu-shade-natural', false) . '>Shade Natural</option>';
-    echo '<option value="ice-submenu-shade-deep" ' . selected('', 'ice-submenu-shade-deep', false) . '>Shade Deep</option>';
-    echo '<option value="ice-submenu-shade-sharp" ' . selected('', 'ice-submenu-shade-sharp', false) . '>Shade Sharp</option>';
-    echo '<option value="ice-submenu-shade-outlined" ' . selected('', 'ice-submenu-shade-outlined', false) . '>Shade Outlined</option>';
-    echo '<option value="ice-submenu-shade-crisp" ' . selected('', 'ice-submenu-shade-crisp', false) . '>Shade Crisp</option>';
-    echo '<option value="ice-submenu-shade-mild" ' . selected('', 'ice-submenu-shade-mild', false) . '>Shade Mild</option>';
-    echo '<option value="ice-submenu-shade-tiny" ' . selected('', 'ice-submenu-shade-tiny', false) . '>Shade Tiny</option>';
-    echo '<option value="ice-submenu-shade-large" ' . selected('', 'ice-submenu-shade-large', false) . '>Shade Large</option>';
+    echo '<option value="ice-modal-button-round" ' . selected('', 'ice-modal-button-round', false) . '>'. esc_html__('Round', 'icecubo') .'</option>';
+    echo '<option value="ice-modal-button-square" ' . selected('', 'ice-modal-button-square', false) . '>'. esc_html__('Square', 'icecubo') .'</option>';
     echo '</select>';
 }
 
 function icecubo_settings_navigation_select_class_6_callback() {
-        
+    
     // This isn't saving to the database since it's only used for the on-screen classes generation.
 
     echo '<select name="icecubo_navigation_select_class_6">';
-    echo '<option value="" ' . selected('', '', false) . '>None</option>';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('None', 'icecubo') .'</option>';
     
-    echo '<option value="ice-submenu-anim-pushUp" ' . selected('', 'ice-submenu-anim-pushUp', false) . '>Push Up</option>';
-    echo '<option value="ice-submenu-anim-pushLeft" ' . selected('', 'ice-submenu-anim-pushLeft', false) . '>Push Left</option>';
-    echo '<option value="ice-submenu-anim-pushRight" ' . selected('', 'ice-submenu-anim-pushRight', false) . '>Push Right</option>';
-    echo '<option value="ice-submenu-anim-pushDown" ' . selected('', 'ice-submenu-anim-pushDown', false) . '>Push Down</option>';
+    echo '<option value="ice-submenu-shade-natural" ' . selected('', 'ice-submenu-shade-natural', false) . '>'. esc_html__('Shade Natural', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-shade-deep" ' . selected('', 'ice-submenu-shade-deep', false) . '>'. esc_html__('Shade Deep', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-shade-sharp" ' . selected('', 'ice-submenu-shade-sharp', false) . '>'. esc_html__('Shade Sharp', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-shade-outlined" ' . selected('', 'ice-submenu-shade-outlined', false) . '>'. esc_html__('Shade Outlined', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-shade-crisp" ' . selected('', 'ice-submenu-shade-crisp', false) . '>'. esc_html__('Shade Crisp', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-shade-mild" ' . selected('', 'ice-submenu-shade-mild', false) . '>'. esc_html__('Shade Mild', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-shade-tiny" ' . selected('', 'ice-submenu-shade-tiny', false) . '>'. esc_html__('Shade Tiny', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-shade-large" ' . selected('', 'ice-submenu-shade-large', false) . '>'. esc_html__('Shade Large', 'icecubo') .'</option>';
+    echo '</select>';
+}
+
+function icecubo_settings_navigation_select_class_7_callback() {
+        
+    // This isn't saving to the database since it's only used for the on-screen classes generation.
+
+    echo '<select name="icecubo_navigation_select_class_7">';
+    echo '<option value="" ' . selected('', '', false) . '>'. esc_html__('None', 'icecubo') .'</option>';
+    
+    echo '<option value="ice-submenu-anim-pushUp" ' . selected('', 'ice-submenu-anim-pushUp', false) . '>'. esc_html__('Push Up', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-anim-pushLeft" ' . selected('', 'ice-submenu-anim-pushLeft', false) . '>'. esc_html__('Push Left', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-anim-pushRight" ' . selected('', 'ice-submenu-anim-pushRight', false) . '>'. esc_html__('Push Right', 'icecubo') .'</option>';
+    echo '<option value="ice-submenu-anim-pushDown" ' . selected('', 'ice-submenu-anim-pushDown', false) . '>'. esc_html__('Push Down', 'icecubo') .'</option>';
     echo '</select>';
 
 }
