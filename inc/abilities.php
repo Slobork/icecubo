@@ -863,14 +863,15 @@ if (! function_exists('icecubo_register_abilities') ) {
                         ),
                     ),
                     'required' => array( 'result' ),
-                    'description' => __( 'The result maps each design template to its current availability. A value of true means its associated patterns (full-page and sections) are available in the Site Editor and Post/Page Editor; false means they are unavailable.', 'icecubo' ),                ),
+                    'description' => __( 'The result maps each design template to its current availability. A value of true means its associated patterns (full-page and sections) are available in the Site Editor and Post/Page Editor; false means they are unavailable.', 'icecubo' ),
+                ),
             ) );
 
-            wp_register_ability( 'icecubo/navigation-global-style', array(
-                'label' => __( 'IceCubo - Navigation Global Style', 'icecubo' ),
-                'description' => __( 'Lists navigation style options that can be added as additional classes to navigation block. You can also update these as global classes to all navigation blocks or reset them. Apply globally or generate classes for an individual block use.', 'icecubo' ),
+            wp_register_ability( 'icecubo/navigation-style', array(
+                'label' => __( 'IceCubo - Navigation Style', 'icecubo' ),
+                'description' => __( 'Lists navigation style options that can be added as additional classes to navigation block. You can also update these as global classes to all navigation blocks, or subsequently reset them. in essense, update menus globally or generate classes for an individual navigation block use.', 'icecubo' ),
                 'category' => 'icecubo-ai-tools',
-                'execute_callback' => 'icecubo_ability_callback_navigation_global_style',
+                'execute_callback' => 'icecubo_ability_callback_navigation_style',
                 'permission_callback' => function( $input = array() ) {
                     if (
                         is_array( $input )
@@ -901,17 +902,11 @@ if (! function_exists('icecubo_register_abilities') ) {
                             'default'     => 'list',
                             'description' => __( 'Use list to read current state of global classes and available choices, update to update classes applied site-wide, or reset to clear the global classes.', 'icecubo' ),
                         ),
-                        'basic_nav_style' => array(
+                        'hover_style' => array(
                             'type'        => 'string',
-                            'enum'        => array( '', 'icecubo-nav-hovers-bottom', 'icecubo-nav-hovers-standard', 'icecubo-nav-hovers-2', 'icecubo-nav-hovers-top' ),
+                            'enum'        => array( '', 'icecubo-nav-hovers-standard', 'icecubo-nav-hovers-top', 'icecubo-nav-hovers-bottom', 'icecubo-nav-hovers-2' ),
                             'default'     => '',
                             'description' => __( 'These are native Navigation block styles, unlike the other options, which may be added only as additional classes. This ability adds the selected style as an additional class. Select one only if the Navigation block does not already have a block style specified. Empty leaves this group unchanged.', 'icecubo' ),
-                        ),
-                        'overlay_button' => array(
-                            'type'        => 'string',
-                            'enum'        => array( '', 'ice-modal-button-round', 'ice-modal-button-square' ),
-                            'default'     => '',
-                            'description' => __( 'Overlay button style. Empty leaves this class group unchanged.', 'icecubo' ),
                         ),
                         'hover_effect' => array(
                             'type'        => 'string',
@@ -931,6 +926,12 @@ if (! function_exists('icecubo_register_abilities') ) {
                             'default'     => '',
                             'description' => __( 'Hover effect speed. Empty leaves this class group unchanged.', 'icecubo' ),
                         ),
+                        'overlay_button' => array(
+                            'type'        => 'string',
+                            'enum'        => array( '', 'ice-modal-button-round', 'ice-modal-button-square' ),
+                            'default'     => '',
+                            'description' => __( 'Overlay button style. Empty leaves this class group unchanged.', 'icecubo' ),
+                        ),
                         'submenu_style' => array(
                             'type'        => 'string',
                             'enum'        => array( '', 'ice-submenu-shade-natural', 'ice-submenu-shade-deep', 'ice-submenu-shade-sharp', 'ice-submenu-shade-outlined', 'ice-submenu-shade-crisp', 'ice-submenu-shade-mild', 'ice-submenu-shade-tiny', 'ice-submenu-shade-large' ),
@@ -945,7 +946,7 @@ if (! function_exists('icecubo_register_abilities') ) {
                         ),
                     ),
                     'additionalProperties' => false,
-                    'description' => __( 'Omit mode or use list to read settings. For update, set one or more class groups. Use reset to clear the global value.', 'icecubo' ),
+                    'description' => __( 'Omit mode or use list to read settings. For update, set one or more class groups, each group can be omitted except if it is dependent on the parent group (e.g. hover_effect depends on hover_style). Use reset to clear the global value.', 'icecubo' ),
                 ),
                 'output_schema' => array(
                     'type'       => 'object',
@@ -958,18 +959,18 @@ if (! function_exists('icecubo_register_abilities') ) {
                                 'available_classes' => array(
                                     'type' => 'object',
                                     'properties' => array(
-                                        'basic_nav_style' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
-                                        'overlay_button' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                        'hover_style' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                         'hover_effect' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                         'hover_effect_size' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                         'hover_effect_speed' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
+                                        'overlay_button' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                         'submenu_style' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                         'submenu_animation' => array( 'type' => 'object', 'additionalProperties' => array( 'type' => 'string' ) ),
                                     ),
                                 ),
                             ),
                             'required' => array( 'mode', 'global_classes', 'available_classes' ),
-                            'description' => __( 'Lists navigation style options that can be added as additional classes to navigation block. You can also update these as global classes to all navigation blocks or reset them. Apply globally or generate classes for an individual block use. In the real usage, options hover_effect, hover_effect_size, hover_effect_speed need basic_nav_style to be defined.', 'icecubo' ),
+                            'description' => __( 'Lists navigation style options that can be added as additional classes to navigation block. You can also update these as global classes to all navigation blocks, or subsequently reset them. in essense, update menus globally or generate classes for an individual navigation block use.', 'icecubo' ),
                         ),
                     ),
                     'required' => array( 'result' ),
@@ -1705,9 +1706,9 @@ if (icecubo_check_license() != false) {
         }
     }
 
-    // The callback that runs when the navigation-global-style ability is executed.
-    if ( ! function_exists( 'icecubo_ability_callback_navigation_global_style' ) ) {
-        function icecubo_ability_callback_navigation_global_style( $input = array() ) {
+    // The callback that runs when the navigation-style ability is executed.
+    if ( ! function_exists( 'icecubo_ability_callback_navigation_style' ) ) {
+        function icecubo_ability_callback_navigation_style( $input = array() ) {
             if ( ! function_exists( 'icecubo_check_license' ) || icecubo_check_license() == false ) {
                 return new WP_Error(
                     'icecubo_navigation_style_license_required',
@@ -1719,15 +1720,11 @@ if (icecubo_check_license() != false) {
             $mode  = isset( $input['mode'] ) ? $input['mode'] : 'list';
 
             $available_classes = array(
-                'basic_nav_style' => array(
-                    'icecubo-nav-hovers-bottom'   => __( 'Hover bottom', 'icecubo' ),
+                'hover_style' => array(
                     'icecubo-nav-hovers-standard' => __( 'Hover standard', 'icecubo' ),
-                    'icecubo-nav-hovers-2'        => __( 'Hover top + bottom', 'icecubo' ),
                     'icecubo-nav-hovers-top'      => __( 'Hover top', 'icecubo' ),
-                ),
-                'overlay_button' => array(
-                    'ice-modal-button-round'  => __( 'Round', 'icecubo' ),
-                    'ice-modal-button-square' => __( 'Square', 'icecubo' ),
+                    'icecubo-nav-hovers-bottom'   => __( 'Hover bottom', 'icecubo' ),
+                    'icecubo-nav-hovers-2'        => __( 'Hover top + bottom', 'icecubo' ),
                 ),
                 'hover_effect' => array(
                     'ice-hover-transit-from-left'   => __( 'Transit from left', 'icecubo' ),
@@ -1740,6 +1737,10 @@ if (icecubo_check_license() != false) {
                 ),
                 'hover_effect_speed' => array(
                     'ice-hov-slow' => __( 'Slow', 'icecubo' ),
+                ),
+                'overlay_button' => array(
+                    'ice-modal-button-round'  => __( 'Round', 'icecubo' ),
+                    'ice-modal-button-square' => __( 'Square', 'icecubo' ),
                 ),
                 'submenu_style' => array(
                     'ice-submenu-shade-natural'  => __( 'Shade Natural', 'icecubo' ),
