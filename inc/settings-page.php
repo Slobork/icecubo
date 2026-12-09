@@ -274,6 +274,14 @@ if ( ! function_exists( 'icecubo_register_settings' ) ) {
             );
 
             add_settings_field(
+                'templates_check_all',
+                esc_html__('Check / Uncheck All', 'icecubo'),
+                'icecubo_settings_template_checkbox_all_callback',
+                $tab_settings,
+                'section_templates'
+            );
+
+            add_settings_field(
                 'template_agency',
                 esc_html__('Agency', 'icecubo'),
                 'icecubo_settings_template_checkbox_one_callback',
@@ -760,6 +768,10 @@ function icecubo_settings_section_templates_callback() {
     echo '<p style="font-size: 18px; margin-bottom: 3px;">' .esc_html__('Select the design templates you want to use.', 'icecubo') . '</p>';
     echo '<p style="font-size: 18px; margin-top: 3px; margin-bottom: 3px;">' .esc_html__('Each template has its own set of patterns, sections and customization options.', 'icecubo') . '</p>';
     echo '<p style="font-size: 18px; margin-top: 3px;">' .esc_html__('Enable them all or select individual ones to de-clutter the space inside the Editor, it\'s up to you.', 'icecubo') . '</p>';
+}
+
+function icecubo_settings_template_checkbox_all_callback() {
+    echo '<input type="checkbox" name="icecubo_template_agency_checkbox_all" value="1"/>';
 }
 
 function icecubo_settings_template_checkbox_one_callback() {
