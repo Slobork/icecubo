@@ -11,7 +11,7 @@ if (! defined('ABSPATH') ) {
  * @author   MaxPressy <webmaster@maxpressy.com>
  * @license  GPL v2 or later
  * @link     maxpressy.com
- * 
+ *
  * @wordpress-theme
  * Theme Name:         IceCubo
  * Description:        IceCubo is a block-based theme for WordPress.

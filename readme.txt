@@ -12,7 +12,7 @@ IceCubo is a block-based theme for WordPress. Fundamentally may be used as a sta
 
 == Changelog ==
 
-= 1.2.7 - 2026-12-11 =
+= 1.2.7 - 2026-12-11 = 
 * Raise the minimum PHP version to 8.0
 * Various styling improvement over the patterns
 * General code cleaning 
