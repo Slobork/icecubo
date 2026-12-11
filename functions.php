@@ -35,7 +35,7 @@ define('ICECUBO_VERSION', wp_get_theme()->get('Version'));
  * Include other PHP files with functions and features of the theme.
  */
 require_once get_theme_file_path('inc/key.php');
-// require_once get_theme_file_path('inc/settings-page.php');
+require_once get_theme_file_path('inc/settings-page.php');
 require_once get_theme_file_path('inc/abilities.php');
 require_once get_theme_file_path('inc/register-block-patterns.php');
 require_once get_theme_file_path('inc/register-block-styles.php');
