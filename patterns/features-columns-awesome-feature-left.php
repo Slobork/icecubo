@@ -4,7 +4,8 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Columns - Awesome feature cover mesage on the left.
+ * Title: Columns - Awesome feature cover message on the left.
+ * Description: A feature section using columns, image or media blocks. Use this pattern to explain the benefits and qualities that distinguish the offering.
  * Slug: icecubo/features-columns-awesome-feature-left
  * Categories: icecubo-features
  */

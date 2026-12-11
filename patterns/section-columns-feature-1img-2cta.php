@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Image on left, CTA on right.
+ * Description: A section using image or cover blocks, columns, with overlap, alignment, and background styling. Use this pattern to explain a key offering or benefit and lead visitors toward further details or action.
  * Slug: icecubo/section-columns-feature-1img-2cta
  * Categories: icecubo-section
  */

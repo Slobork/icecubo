@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Content part for the page template without a title and site header.
+ * Description: A page template content area with the page body and the title or header elements specified in the title. Use this pattern to display page content in a streamlined template without a page title, with the header elements set by the variant.
  * Slug: icecubo/template-page-notitle-noheader
  * Categories: hidden
  * Inserter:false

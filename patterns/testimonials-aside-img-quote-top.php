@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials in columns with image aside and larger quote on top.
+ * Description: A testimonial layout with an image and a multi-column arrangement. Use this pattern to showcase customer feedback and build confidence in the service or product.
  * Slug: icecubo/testimonials-aside-image-quote-top
  * Categories: icecubo-testimonials
  */

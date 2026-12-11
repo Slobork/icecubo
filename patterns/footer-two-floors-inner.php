@@ -5,13 +5,14 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Two floors - inner content.
+ * Description: A footer arranged in the number of sections described in the title, with a site logo or title, social links and its stated background or divider treatment. Use this pattern to close the page with useful site information and links that help visitors find their next destination.
  * Slug: icecubo/footer-2floors-inner
  * Inserter: false
  * Categories: hidden
  */
 ?>
-<!-- wp:columns {"style":{"spacing":{"padding":{"top":"var:preset|spacing|x-small","bottom":"var:preset|spacing|x-small"}}}} -->
-<div class="wp-block-columns" style="padding-top:var(--wp--preset--spacing--x-small);padding-bottom:var(--wp--preset--spacing--x-small)"><!-- wp:column {"width":"60%"} -->
+<!-- wp:columns {"style":{"spacing":{"padding":{"top":"var:preset|spacing|x-large","bottom":"var:preset|spacing|large"}}}} -->
+<div class="wp-block-columns" style="padding-top:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--large)"><!-- wp:column {"width":"60%"} -->
 <div class="wp-block-column" style="flex-basis:60%"><!-- wp:paragraph {"fontSize":"x-large"} -->
 <p class="has-x-large-font-size">About us</p>
 <!-- /wp:paragraph -->

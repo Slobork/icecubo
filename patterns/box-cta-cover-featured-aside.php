@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Call to action box - Featured aside, in a gradient cover
+ * Description: Cover-backed columns with headings and supporting copy, action buttons, with spacing, borders, and background styling. Use this pattern to focus attention on one offer and encourage visitors to inquire, sign up, or take another next step.
  * Slug: icecubo/box-cta-cover-featured-aside
  * Categories: icecubo-box
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Project page content (4).
+ * Description: A page composition combining the sections and layout described in the title. Use this pattern to present a project’s goals, process, and outcomes to prospective clients.
  * Slug: icecubo/page-content-project-4
  * Categories: icecubo-page-project
  */

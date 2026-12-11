@@ -4,7 +4,8 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Footer: Two floors - large searchbox and links on side.
+ * Title: Footer: Two floors - large search-box and links on side.
+ * Description: A footer arranged in the number of sections described in the title, with a site logo or title, a search field and its stated background or divider treatment. Use this pattern to close the page with useful site information and links that help visitors find their next destination.
  * Slug: icecubo/footer-2floors-large-searchbox
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Portfolio items in a grid.
+ * Description: A portfolio layout featuring project imagery. Use this pattern to showcase completed work and help prospective clients understand the organization’s capabilities.
  * Slug: icecubo/portfolio-items-grid
  * Categories: icecubo-portfolio
  */

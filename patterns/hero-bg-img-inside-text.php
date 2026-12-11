@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Background cover image and a text message (heading and a paragraph).
+ * Description: An image-led header layout with a prominent image or cover area, a headline. Use this pattern to make the page’s main message and offering clear and guide visitors toward an action.
  * Slug: icecubo/hero-bg-img-inside-text
  * Categories: icecubo-hero
  */

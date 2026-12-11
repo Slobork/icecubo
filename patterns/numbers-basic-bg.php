@@ -4,7 +4,8 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Numbers in columns (with backgroud applied).
+ * Title: Numbers in columns (with background applied).
+ * Description: A statistics section presenting figures in the column or cover layout described in the title. Use this pattern to make key results or milestones easy to scan and use them to support the organization’s credibility.
  * Slug: icecubo/numbers-basic-bg
  * Categories: icecubo-numbers
  */

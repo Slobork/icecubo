@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Covers - Alternate Background Color, Feature Inside With Image And Call To Action.
+ * Description: A section using image or cover blocks, with overlap, alignment, and background styling. Use this pattern to give an important page section visual prominence while communicating its key message.
  * Slug: icecubo/section-cover-alternate-bg-columns-feature-inside
  * Categories: icecubo-section
  */

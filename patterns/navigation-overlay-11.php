@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Mix Light Colors with Scaling Animation from the Top Right. Large Curved Left Edge. Aligned right.
+ * Description: A light navigation overlay with a right-aligned vertical menu that scales in from the top right, framed by a large curved edge and radial gradient cover. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-11
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

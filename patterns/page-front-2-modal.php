@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Basic Layout front page (2). Header-Hero plus features and testimonials sections.
+ * Description: A page composition combining the sections and layout described in the title. Use this pattern to introduce the organization on its home page, highlight its main offerings, and direct visitors to key next steps.
  * Slug: icecubo/page-front-2-modal
  * Categories: hidden
  * Inserter: false

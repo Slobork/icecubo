@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features outline in columns.
+ * Description: A feature section using columns. Use this pattern to explain the benefits and qualities that distinguish the offering.
  * Slug: icecubo/features-basic-1st
  * Categories: icecubo-features
  */

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials basic outline in columns.
+ * Description: A testimonial layout with a multi-column arrangement. Use this pattern to showcase customer feedback and build confidence in the service or product.
  * Slug: icecubo/testimonials-1st
  * Categories: icecubo-testimonials
  */

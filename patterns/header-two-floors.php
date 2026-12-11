@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header: Two floors - Logo and company info on the first, navigation on the second.
+ * Description: A site header centered on the logo and navigation, with the menu alignment and visual treatment described in the title. Use this pattern to identify the site and give visitors clear access to its main navigation.
  * Slug: icecubo/header-two-floors
  * Categories: icecubo-header
  * Block Types: core/template-part/header
@@ -27,8 +28,8 @@ if (! defined('ABSPATH') ) {
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"top":"0.25rem"}}},"backgroundColor":"white-ice","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
-<div class="wp-block-group alignwide has-white-ice-background-color has-background" style="margin-top:0.25rem"><!-- wp:navigation {"overlayBackgroundColor":"white-ice","overlayTextColor":"darko","className":"is-style-icecubo-nav-hovers-standard ice-submenu-shade ice-submenu-anim-pushUp ice-modal-button-round","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","orientation":"horizontal","flexWrap":"nowrap"}} /-->
+<!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"top":"0.25rem"},"blockGap":"var:preset|spacing|xxx-small"}},"backgroundColor":"white-ice","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group alignwide has-white-ice-background-color has-background" style="margin-top:0.25rem"><!-- wp:navigation {"overlayBackgroundColor":"white-ice","overlayTextColor":"darko","className":"is-style-icecubo-nav-hovers-standard ice-submenu-shade-mild ice-submenu-anim-pushUp ice-modal-button-round","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","orientation":"horizontal","flexWrap":"nowrap"}} /-->
 
 <!-- wp:search {"label":"Search","showLabel":false,"placeholder":"search...","buttonText":"Search","buttonPosition":"no-button","buttonUseIcon":true} /--></div>
 <!-- /wp:group --></div>

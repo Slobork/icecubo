@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With A Hero Section - Light Background With Animated Balloons as a Decor.  Clear Title and a Call To Action. (Premium).
+ * Description: A hero with a light background, animated balloon decorations, a clear headline, and a call to action. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-hero-pro-light-background-with-animated-balloons-as-decor
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

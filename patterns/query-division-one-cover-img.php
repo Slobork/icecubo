@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Posts splitted in 2 columns, wrapped in a group. Featured image as a cover.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title. Use this pattern to surface relevant posts and make it easier for readers to discover more articles.
  * Slug: icecubo/query-division-one-cover-img
  * Categories: icecubo-query-division-one
  */
@@ -86,7 +87,7 @@ if (! defined('ABSPATH') ) {
 <!-- /wp:spacer -->
 
 <!-- wp:paragraph {"align":"right"} -->
-<p class="has-text-align-right">→See more from <a href="#">TECHNOLOGY</a></p>
+<p class="has-text-align-right">See more from <a href="#">TECHNOLOGY</a> →</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>

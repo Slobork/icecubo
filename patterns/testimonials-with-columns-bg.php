@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Testimonials with image placeholder, in columns with group background.
+ * Description: A testimonial layout with an image and a multi-column arrangement. Use this pattern to showcase customer feedback and build confidence in the service or product.
  * Slug: icecubo/testimonials-with-columns-bg
  * Categories: icecubo-testimonials
  */

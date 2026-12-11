@@ -1,4 +1,3 @@
-
 /* border-box all the things! */
 html {
     box-sizing: border-box;
@@ -92,15 +91,6 @@ pre { overflow: auto; }
 }
 
 /**
- * Gallery captions background 
- * - Doing it here, coz in theme.json it's not working without !important
- */
-.wp-block-gallery.wp-block-gallery .wp-block-image .wp-element-caption {
-    background: linear-gradient(0deg, color-mix(in srgb, var(--wp--preset--color--shade-6) 95%, transparent), #00000014);
-    padding: .75em;
-}
-
-/**
  * When h element is the first in the group,
  * set the margin-top here instead in theme.json so it can be overwritten in block elements through UI.
  * This is coz by default WordPress is using 'body .is-layout-constrained >' or 'body .is-layout-flow >' property
@@ -117,12 +107,15 @@ pre { overflow: auto; }
  */
 :where(body .is-layout-flow,body .is-layout-constrained) > :where(h1,h2,h3,h4,h5,h6):not(.wp-block-post-title):not(.wp-block-query-title):first-child:first-child {margin-top: var(--wp--preset--spacing--x-large);}
 
-
 /**
  * Small margin on the top of all elements inside the flow and constrained layouts.
- * Overwrites the defalt which is medium
+ * Bypass the :first-child, that resolves the unwanted spacing inside the header and footer.
+ * Overwrites the defalt which is medium.
+ * Bypass the headings and list items, to gain their own spacing.
+ * Specify separately the headings margin.
  */
-:root :where(.is-layout-flow, .is-layout-constrained) > * {margin-block-start: var(--wp--preset--spacing--small)}
+:root :where(.is-layout-flow, .is-layout-constrained) > :not(.wp-block-list):not(.wp-block-heading):not(:first-child) {margin-block-start: var(--wp--preset--spacing--small)}
+:root :where(.is-layout-flow, .is-layout-constrained) > .wp-block-heading {margin-block-start: var(--wp--preset--spacing--x-large)}
 
 /**
  * text-decoration in links is important for accessibility. However,
@@ -159,6 +152,8 @@ body:not([class*="template-boxed"], [class*="template-blank"]) footer { margin-t
  * Blocks
  */
 
+.wp-block-breadcrumbs.wp-block-breadcrumbs {margin-top: -.5rem;}
+
 /**
  * Logo - remove any background effects on hover (they are actually added on links, but logo is a link as well)
  */
@@ -189,6 +184,15 @@ body:not([class*="template-boxed"], [class*="template-blank"]) footer { margin-t
 
 /* Image or media-text blocks - remove any background effects on hover */
 .ice-hover-remove-style img:hover{background-size: 100%; background: none; padding: 0; box-shadow: none; border: 0; border-radius: 0; filter: none; clip-path: unset; transition: all .7s ease;}
+
+/**
+ * Gallery captions background 
+ * - Doing it here, coz in theme.json it's not working without !important
+ */
+.wp-block-gallery.wp-block-gallery .wp-block-image .wp-element-caption {
+    background: color-mix(rgba(0, 0, 0, 0.75), var(--wp--preset--color--primary));
+    padding: .5em;
+}
 
 /* Small screens */
 @media (max-width: 599px) {

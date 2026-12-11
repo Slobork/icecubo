@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Present a feature. Columns wrapped with a group element. Large image aside and description on the other side. CTA at the end.
+ * Description: A feature section with a large image, an action button, a two-column layout; supporting details follow the arrangement described in the title. Use this pattern to explain a key offering or benefit and lead visitors toward further details or action.
  * Slug: icecubo/section-group-columns-large-img-aside-feature-cta
  * Categories: icecubo-section
  */

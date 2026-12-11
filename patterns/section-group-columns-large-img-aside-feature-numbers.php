@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Present a features in group. Columns with large image aside. Numbers on the other side.
+ * Description: A feature section with a large image, a two-column layout; supporting details follow the arrangement described in the title. Use this pattern to highlight measurable results and strengthen confidence in the organization’s work.
  * Slug: icecubo/section-group-columns-large-img-aside-feature-numbers
  * Categories: icecubo-section
  */

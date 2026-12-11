@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features grid with Media & Text.
+ * Description: A feature section using image or media blocks. Use this pattern to explain a key offering or benefit and lead visitors toward further details or action.
  * Slug: icecubo/section-media-text-grid
  * Categories: icecubo-section
  */

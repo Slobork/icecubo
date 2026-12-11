@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Columns - Team with a cover message on center.
+ * Description: A team section arranged in columns, with member portraits, names, roles, and social links. Use this pattern to introduce the people behind the organization and build familiarity with the team.
  * Slug: icecubo/team-cover-message-center
  * Categories: icecubo-team
  */

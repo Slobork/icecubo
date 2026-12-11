@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Portfolio in columns with background for each cover block.
+ * Description: A portfolio layout featuring project imagery and a grid or gallery arrangement. Use this pattern to showcase completed work and help prospective clients understand the organization’s capabilities.
  * Slug: icecubo/portfolio-basic-bg
  * Categories: icecubo-portfolio
  */

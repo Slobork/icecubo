@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Posts wrapped in a group. Accent byline and terms.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title. Use this pattern to surface relevant posts and make it easier for readers to discover more articles.
  * Slug: icecubo/query-division-one-accent-byline-terms
  * Categories: icecubo-query-division-one
  */
@@ -41,6 +42,6 @@ if (! defined('ABSPATH') ) {
 <!-- /wp:query -->
 
 <!-- wp:paragraph {"align":"right"} -->
-<p class="has-text-align-right">→See more from <a href="#">TECHNOLOGY</a></p>
+<p class="has-text-align-right">See more from <a href="#">TECHNOLOGY</a> →</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->

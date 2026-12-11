@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Sticky column - with a call to action
+ * Description: A multi-column layout with headings and supporting copy, action buttons, with spacing, borders, and background styling. Use this pattern to focus attention on one offer and encourage visitors to inquire, sign up, or take another next step.
  * Slug: icecubo/box-cta-sticky-column
  * Categories: icecubo-box
  */

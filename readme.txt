@@ -1,8 +1,8 @@
 === IceCubo ===
 Contributors: MaxPressy
-Requires at least: 6.9
-Tested up to: 7.1
-Requires PHP: 7.4
+Tested up to: 7.2
+Requires at least: 7.0
+Requires PHP: 8.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -11,6 +11,12 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 IceCubo is a block-based theme for WordPress. Fundamentally may be used as a starter theme and be built upon with block libraries or page builders. However, as a stand-alone solution, it comes with pre-built design patterns that you can utilize to make pages quickly. Basically, easily assemble most of the presentational Websites like business, corporate, portfolio, or other kinds of sites. IceCubo is fully responsive, cross-browser compatible, translation ready & SEO friendly. It is also compatible with Woocommerce, so it can serve as a base even for e-commerce sites. Though it's lightweight, still, it comes with several pre-designed styles, which enables quick switching between different color schemes.
 
 == Changelog ==
+
+= 1.2.7 - 2026-12-11 = 
+* Raise the minimum PHP version to 8.0
+* Various styling improvement over the patterns
+* General code cleaning 
+* New: Abilities configuration (for the AI usage over the MCP)
 
 = 1.2.6 - 2026-08-20 =
 * Added Navigation Overlays as patterns 
@@ -165,7 +171,7 @@ Fix: Headings' spacing. Moved its styling to theme.json, but the downside is tha
 
 == Copyright ==
 
-IceCubo WordPress Theme, (C) 2023 
+IceCubo WordPress Theme, (C) 2026
 IceCubo is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify

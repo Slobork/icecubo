@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With A Hero Section - Curvy Background With Ellipse At The Bottom. Title, Call To Action, Image. (Premium).
+ * Description: A hero with a headline, call to action, and image on a curved background ending in an ellipse. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-hero-pro-curvy-background-with-ellipse-bottom-title-call-to-action-image
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

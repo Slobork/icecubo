@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Byline.
+ * Description: A post metadata or footer element arranged with the alignment and styling described in the title. Use this pattern to give readers context about the post’s author and publication details.
  * Slug: icecubo/post-byline-oval
  * Categories: hidden
  * Inserter: false

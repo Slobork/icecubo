@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Query of posts (Grid).
+ * Description: A post-query layout showing post titles, pagination in the arrangement described by the title. Use this pattern to surface relevant posts and make it easier for readers to discover more articles.
  * Slug: icecubo/query-basic-grid
  * Categories: hidden
  * Inserter: false

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: No results on a query.
+ * Description: A post-query layout showing post listings in the arrangement described by the title. Use this pattern to orient readers when a query has no matching posts and help them continue exploring.
  * Slug: icecubo/query-part-no-results
  * Categories: hidden
  * Inserter: false

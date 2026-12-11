@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Basic Layout used on the front page (2). Features and testimonials sections.
+ * Description: A page composition combining the sections and layout described in the title. Use this pattern to introduce the organization on its home page, highlight its main offerings, and direct visitors to key next steps.
  * Slug: icecubo/page-front-2-main
  * Categories: icecubo-section
  */

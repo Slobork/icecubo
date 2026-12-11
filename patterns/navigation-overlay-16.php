@@ -4,7 +4,8 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: "Transit Matching Background. Curved Edge at the Bottom Right.Menu Aligned Center with Close Button at Right."
+ * Title: Transit Matching Background. Curved Edge at the Bottom Right.Menu Aligned Center with Close Button at Right.
+ * Description: A centered vertical navigation overlay with a slide-background entrance, a close control on the right, and a curved lower-right edge over a matching gradient cover. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-16
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features with image in columns with background for each cover block.
+ * Description: A feature section using columns, image or media blocks. Use this pattern to explain the benefits and qualities that distinguish the offering.
  * Slug: icecubo/features-basic-bg-image
  * Categories: icecubo-features
  */

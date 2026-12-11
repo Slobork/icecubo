@@ -6,6 +6,7 @@ if (! defined('ABSPATH') ) {
 /**
  * Title: 404 error content.
  * Slug: icecubo/404
+ * Description: A 404 error page with a message and a search form (the simple, in a single column). Use this pattern to help visitors recover from a missing page and continue browsing or search the site.
  * Categories: icecubo-404
  */
 ?>

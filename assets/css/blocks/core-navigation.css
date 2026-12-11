@@ -1,3 +1,6 @@
+/* When a navigation has a background color, make it tighter than the WordPress does initially. They put padding: .5em 1em */
+:where(.wp-block-navigation.has-background .wp-block-navigation-item a:not(.wp-element-button)), :where(.wp-block-navigation.has-background .wp-block-navigation-submenu a:not(.wp-element-button)) {padding: .35em .5em;}
+
 /* Menu item - Since '--wp--style--global--wide-size' is declared in %, it breaks the menu item with multiple words (also in the mega-menu). This resolves it */
 .wp-block-navigation-item__content { width: max-content; }
 
@@ -7,7 +10,7 @@
     gap: .3em;
 }
 
-/* Submenu icon ˘ make sure it's centered */
+/* Icon for the submenu indicator (˘) make sure it's centered */
 .wp-block-navigation__submenu-icon.wp-block-navigation__submenu-icon {margin-top: 0; margin-bottom: 0;}
 
 /* Mobile menu modal overlay - make the submenu on vertical ends tighten */
@@ -51,3 +54,29 @@ nav .wp-block-search__button svg {
 
 /* Make the overlay fixed, i.e. without scrolling */
 .wp-block-navigation__overlay-container { overflow: hidden; }
+
+/* Nav item hover - standard (bottom on top items and underline on the sub-menu items) */
+.icecubo-nav-hovers-standard ul:not(.wp-block-navigation__submenu-container) > li.wp-block-navigation-item > a::before {content: ''; position: absolute; left: 0; right: 0; border: 2px solid transparent; bottom: 0; top: 0; transition: all .2s ease-in-out;} 
+.icecubo-nav-hovers-standard li.is-style-icecubo-nav-item-outline > a::before {border-radius: var(--wp--custom--radius-large)} 
+.icecubo-nav-hovers-standard li.wp-block-navigation-item.wp-block-navigation-link > a:hover::before {border-bottom: 2px solid}
+.icecubo-nav-hovers-standard li.wp-block-navigation-item ul li.wp-block-navigation-item a:hover::before {border-bottom: 2px solid}
+.icecubo-nav-hovers-standard ul.is-style-icecubo-nav-submenu-mega li.wp-block-navigation-item:not(.wp-block-navigation-link) > a:hover {box-shadow: 0 2px 0; transition: box-shadow .2s ease-in-out;} 
+.icecubo-nav-hovers-standard ul.wp-block-navigation__submenu-container > li.wp-block-navigation-item > a:hover {text-decoration: underline}
+/* Nav item hover - bottom mark */
+.icecubo-nav-hovers-bottom li.wp-block-navigation-item > a::before {content: ''; position: absolute; left: 0; right: 0; border: 2px solid transparent; bottom: 0; top: 0; transition: all .2s ease-in-out;} 
+.icecubo-nav-hovers-bottom li.is-style-icecubo-nav-item-outline > a::before {border-radius: var(--wp--custom--radius-large)} 
+.icecubo-nav-hovers-bottom li.wp-block-navigation-item.wp-block-navigation-link > a:hover::before {border-bottom: 2px solid}
+.icecubo-nav-hovers-bottom li.wp-block-navigation-item ul li.wp-block-navigation-item a:hover::before {border-bottom: 2px solid}
+.icecubo-nav-hovers-bottom ul.is-style-icecubo-nav-submenu-mega li.wp-block-navigation-item:not(.wp-block-navigation-link) > a:hover {box-shadow: 0 2px 0; transition: box-shadow .2s ease-in-out;}
+/* Nav item hover - top mark */
+.icecubo-nav-hovers-top li.wp-block-navigation-item > a::before {content: ''; position: absolute; left: 0; right: 0; border: 2px solid transparent; bottom: 0; top: 0; transition: all .2s ease-in-out;} 
+.icecubo-nav-hovers-top li.is-style-icecubo-nav-item-outline > a::before {border-radius: var(--wp--custom--radius-large)} 
+.icecubo-nav-hovers-top li.wp-block-navigation-item.wp-block-navigation-link > a:hover::before {border-top: 2px solid}
+.icecubo-nav-hovers-top li.wp-block-navigation-item ul li.wp-block-navigation-item a:hover::before {border-top: 2px solid}
+.icecubo-nav-hovers-top ul.is-style-icecubo-nav-submenu-mega li.wp-block-navigation-item:not(.wp-block-navigation-link) > a:hover {box-shadow: 0 -2px 0; transition: box-shadow .2s ease-in-out;}
+/* Nav item hover - 2 marks (top + bottom) */
+.icecubo-nav-hovers-2 li.wp-block-navigation-item > a::before {content: ''; position: absolute; left: 0; right: 0; border: 2px solid transparent; bottom: 0; top: 0; transition: all .2s ease-in-out;} 
+.icecubo-nav-hovers-2 li.is-style-icecubo-nav-item-outline > a::before {border-radius: var(--wp--custom--radius-large)} 
+.icecubo-nav-hovers-2 li.wp-block-navigation-item.wp-block-navigation-link > a:hover::before {border-top: 2px solid; border-bottom: 2px solid;}
+.icecubo-nav-hovers-2 li.wp-block-navigation-item ul li.wp-block-navigation-item a:hover::before {border-top: 2px solid; border-bottom: 2px solid;}
+.icecubo-nav-hovers-2 ul.is-style-icecubo-nav-submenu-mega li.wp-block-navigation-item:not(.wp-block-navigation-link) > a:hover {box-shadow: 0 2px 0; transition: box-shadow .2s ease-in-out;}

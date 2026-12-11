@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Media and text as a call to action left aligned. Background from the top, transit gradual dark color to transparent.
+ * Description: An image-led header layout with a prominent image or cover area, a headline, call-to-action buttons. Use this pattern to make the page’s main message and offering clear and guide visitors toward an action.
  * Slug: icecubo/hero-media-text-cta-aligned-left-bg-gradual
  * Categories: icecubo-hero
  */

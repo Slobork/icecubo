@@ -4,24 +4,15 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Header: Spread elements: Logo - nav. Light glowing background transit to transparent.
+ * Title: Header: Spread elements: Logo - nav. Light background transit to transparent.
+ * Description: A wide site header that spreads the logo and navigation over a light background that fades to transparent. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-basic-wide-cover-gradient-light
  * Categories: icecubo-header
  * Block Types: core/template-part/header
  */
 ?>
-<!-- wp:group {"gradient":"primary-to-transparent-linear-gradual","layout":{"type":"constrained"}} -->
-<div class="wp-block-group has-primary-to-transparent-linear-gradual-gradient-background has-background"><!-- wp:group {"align":"wide","layout":{"type":"flex","justifyContent":"space-between"}} -->
-<div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|xx-small"}},"layout":{"type":"flex"}} -->
-<div class="wp-block-group"><!-- wp:site-logo {"width":60} /-->
-
-<!-- wp:group -->
-<div class="wp-block-group"><!-- wp:site-title {"level":0,"fontSize":"large"} /-->
-
-<!-- wp:site-tagline {"style":{"spacing":{"margin":{"top":"0"}}}} /--></div>
-<!-- /wp:group --></div>
-<!-- /wp:group -->
-
-<!-- wp:navigation {"className":"is-style-icecubo-nav-hovers-bottom ice-hover-transit-from-center ice-hov-slow ice-submenu-shade ice-submenu-anim-pushUp ice-modal-button-round","style":{"spacing":{"margin":{"top":"0"},"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","setCascadingProperties":true,"justifyContent":"right","orientation":"horizontal","flexWrap":"nowrap"}} /--></div>
-<!-- /wp:group --></div>
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|xxx-small"}}},"gradient":"primary-to-transparent-linear-gradual","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-primary-to-transparent-linear-gradual-gradient-background has-background" style="padding-top:var(--wp--preset--spacing--xxx-small)">
+<!-- wp:pattern {"slug":"icecubo/header-basic-wide-construct-menu-light"} /-->
+</div>
 <!-- /wp:group -->

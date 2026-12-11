@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Cover - Overlapping section, features at the top.
+ * Description: A section using image or cover blocks, with overlap, alignment, and background styling. Use this pattern to explain a key offering or benefit and lead visitors toward further details or action.
  * Slug: icecubo/section-cover-overlap-features-top
  * Categories: icecubo-section
  */

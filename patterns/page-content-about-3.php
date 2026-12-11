@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: About page (3).
+ * Description: A page composition combining the sections and layout described in the title. Use this pattern to tell the organization’s story, explain its values, and help visitors understand who is behind the work.
  * Slug: icecubo/page-about-3
  * Categories: icecubo-page-about
  */

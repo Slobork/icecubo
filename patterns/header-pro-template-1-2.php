@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Background Image As Parallax, Title and Subtitle centered (Premium).
+ * Description: A parallax background-image hero with a centered headline and subtitle beneath the site identity and navigation. Use this pattern to introduce the site and its main offering, then direct visitors toward a clear next step.
  * Slug: icecubo/header-pro-template-1-2
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header

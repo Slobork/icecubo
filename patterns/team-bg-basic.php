@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Team members in columns with background for each cover block.
+ * Description: A team section arranged in columns, with member portraits, names, roles, and social links. Use this pattern to introduce the people behind the organization and build familiarity with the team.
  * Slug: icecubo/team-bg-basic
  * Categories: icecubo-team
  */

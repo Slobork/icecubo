@@ -4,7 +4,8 @@ if (! defined('ABSPATH') ) {
     exit;
 }
 /**
- * Title: Footer: Two floors - highlight background color, double dotted separator at the top.
+ * Title: Footer: Two floors - highlight background color, double dotted separator at the top (Premium).
+ * Description: A two-level footer with a highlight-color background and double dotted dividers above its columns of about text and service and privacy links. Use this pattern to close the page with useful site information and links that help visitors find their next destination.
  * Slug: icecubo/footer-pro-template-4-1
  * Categories: icecubo-footer
  * Block Types: core/template-part/footer

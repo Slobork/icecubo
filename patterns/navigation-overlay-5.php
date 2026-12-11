@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Dark with Rotating Animation. Menu Aligned Left with Closer Button on the Right.
+ * Description: A dark navigation overlay with a left-aligned vertical menu, a close control on the right, and a reverse rotating entrance. Use this pattern to give visitors a focused overlay menu for navigating the site on mobile or desktop.
  * Slug: icecubo/navigation-overlay-5
  * Categories: icecubo-navigation-overlay
  * Block Types: core/template-part/navigation-overlay

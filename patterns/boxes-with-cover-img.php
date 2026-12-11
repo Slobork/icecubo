@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Boxes with images set as columns with cover background (Optionally add a cover image).
+ * Description: Cover-backed columns with headings and supporting copy, image blocks, action buttons, with spacing, borders, and background styling. Use this pattern to organize related information into clear, scannable groups and help visitors explore each offering.
  * Slug: icecubo/boxes-collection-basic
  * Categories: icecubo-box
  */

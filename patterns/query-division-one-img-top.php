@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Posts wrapped in a group - Featured image at top.
+ * Description: A post-query layout showing featured images, post titles in the arrangement described by the title. Use this pattern to surface relevant posts and make it easier for readers to discover more articles.
  * Slug: icecubo/query-division-one-img-top
  * Categories: icecubo-query-division-one
  */
@@ -39,6 +40,6 @@ if (! defined('ABSPATH') ) {
 <!-- /wp:query -->
 
 <!-- wp:paragraph -->
-<p>→See more from <a href="#">TECHNOLOGY</a></p>
+<p>See more from <a href="#">TECHNOLOGY</a> →</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->

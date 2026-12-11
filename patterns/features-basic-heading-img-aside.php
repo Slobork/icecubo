@@ -5,6 +5,7 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Features in columns with heading and image aside.
+ * Description: A feature section using columns, image or media blocks. Use this pattern to explain the benefits and qualities that distinguish the offering.
  * Slug: icecubo/features-basic-heading-img-aside
  * Categories: icecubo-features
  */

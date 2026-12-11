@@ -5,24 +5,15 @@ if (! defined('ABSPATH') ) {
 }
 /**
  * Title: Header With a Hero Section. Two columns CTA above wide image as placeholder.
+ * Description: A hero with a two-column call to action above a wide image area. Use this pattern to introduce the page’s main message and offering, then guide visitors toward a clear next step.
  * Slug: icecubo/header-hero-cover-cta-above-wide-img
  * Categories: icecubo-headerhero
  * Block Types: core/template-part/header
  */
 ?>
 <!-- wp:cover {"gradient":"darko-to-primary-linear-gradual","contentPosition":"center center","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|xxx-small","bottom":"var:preset|spacing|x-large"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-cover alignfull" style="padding-top:var(--wp--preset--spacing--xxx-small);padding-bottom:var(--wp--preset--spacing--x-large)"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim has-background-gradient has-darko-to-primary-linear-gradual-gradient-background"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"align":"wide","layout":{"type":"flex","justifyContent":"space-between"}} -->
-<div class="wp-block-group alignwide"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|xx-small"}},"layout":{"type":"flex"}} -->
-<div class="wp-block-group"><!-- wp:site-logo {"width":60} /-->
-
-<!-- wp:group -->
-<div class="wp-block-group"><!-- wp:site-title {"level":0,"style":{"elements":{"link":{"color":{"text":"var:preset|color|primary-light"}}}},"fontSize":"xl"} /--></div>
-<!-- /wp:group --></div>
-<!-- /wp:group -->
-
-<!-- wp:navigation {"textColor":"white-ice","overlayBackgroundColor":"darko-transit","overlayTextColor":"white-ice","className":"is-style-icecubo-nav-hovers-standard ice-submenu-shade ice-submenu-anim-pushUp ice-modal-button-round","style":{"spacing":{"margin":{"top":"0"},"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","setCascadingProperties":true,"justifyContent":"right","orientation":"horizontal","flexWrap":"nowrap"}} /--></div>
-<!-- /wp:group -->
-
+<div class="wp-block-cover alignfull" style="padding-top:var(--wp--preset--spacing--xxx-small);padding-bottom:var(--wp--preset--spacing--x-large)"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim has-background-gradient has-darko-to-primary-linear-gradual-gradient-background"></span><div class="wp-block-cover__inner-container">
+<!-- wp:pattern {"slug":"icecubo/header-basic-wide-construct-menu-dark"} /-->
 <!-- wp:group {"align":"full","className":"is-light","style":{"spacing":{"padding":{"top":"var:preset|spacing|medium"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull is-light" style="padding-top:var(--wp--preset--spacing--medium)"><!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|xxx-large"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignwide" style="margin-bottom:var(--wp--preset--spacing--xxx-large)"><!-- wp:columns {"align":"full","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|xx-large","left":"var:preset|spacing|xx-large"}}}} -->
@@ -31,8 +22,8 @@ if (! defined('ABSPATH') ) {
 <h2 class="wp-block-heading is-style-icecubo-accent-text-huge-2 has-highlight-2-color has-text-color has-xxxxl-font-size">IceCubo WordPress Theme<br></h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"textColor":"highlight-3"} -->
-<p class="has-highlight-3-color has-text-color"><strong>A block-based WordPress theme. Use it as a starting point, just like adding ice to the glass, then pour it over to create thrilling Websites!<br></strong></p>
+<!-- wp:paragraph {"textColor":"highlight-3","fontSize":"large"} -->
+<p class="has-highlight-3-color has-text-color has-large-font-size">A block-based WordPress theme. Use it as a starting point, just like adding ice to the glass, then pour it over to create thrilling Websites!<br></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|medium"}}}} -->
@@ -45,8 +36,8 @@ if (! defined('ABSPATH') ) {
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 
-<!-- wp:paragraph {"textColor":"white","fontSize":"extra-small"} -->
-<p class="has-white-color has-text-color has-extra-small-font-size">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+<!-- wp:paragraph {"textColor":"white","fontSize":"medium"} -->
+<p class="has-white-color has-text-color has-medium-font-size">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
