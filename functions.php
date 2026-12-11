@@ -13,10 +13,10 @@ if (! defined('ABSPATH') ) {
  * @link     maxpressy.com
  *
  * @wordpress-theme
- * Theme Name:         IceCubo
- * Description:        IceCubo is a block-based theme for WordPress.
- * Plugin URI:          https://maxpressy.com/booster-sweeper/asset-cleanup-wordpress-plugin-manager/
- * Description:         Boost the Website speed by sweeping assets your pages do not need!
+ * Theme Name:          IceCubo
+ * Description:         IceCubo is a block-based theme for WordPress.
+ * Plugin URI:          https://maxpressy.com/icecubo/
+ * Description:         IceCubo is a block-based theme for WordPress.
  * Version:             1.2.7
  * Requires at least:   7.0
  * Requires PHP:        8.0
