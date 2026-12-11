@@ -15,7 +15,7 @@ if (! defined('ABSPATH') ) {
  * @wordpress-theme
  * Theme Name:          IceCubo
  * Description:         IceCubo is a block-based theme for WordPress.
- * Plugin URI:          https://maxpressy.com/icecubo/
+ * Theme URI:           https://maxpressy.com/icecubo/
  * Description:         IceCubo is a block-based theme for WordPress.
  * Version:             1.2.7
  * Requires at least:   7.0
